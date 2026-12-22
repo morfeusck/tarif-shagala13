@@ -1,59 +1,647 @@
-<!doctype html><html lang="ru"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏢</text></svg>">
-<title>Тариф Эталон Шагала 13</title></head><body>
+<!doctype html>
+<html lang="ru" data-saved="obj=flat&amp;compare=actual&amp;view=tree&amp;source=plan&amp;unit=month&amp;extra=new"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="application-version" content="2.0">
+<meta name="theme-color" content="#17251e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='10' fill='%2317251e'/%3E%3Cpath fill='%23d6fa77' d='M7 40V16L20 8V40ZM23 40V8L31 12V40ZM34 40V19L41 23V40Z'/%3E%3C/svg%3E">
+<title>Шагала, 13 · Сравнение тарифов</title>
 <style>
-:root{--bg:#f7f7f5;--surface:#ffffff;--ink:#0b0b0b;--ink2:#52514e;--muted:#8a8984;--line:#e4e3df;
- --c1:#2a78d6;--c2:#eb6834;--c3:#1baf7a;--c4:#eda100;--node:#3a3a38;}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#141413;--surface:#1a1a19;--ink:#fff;--ink2:#c3c2b7;--muted:#8a8984;--line:#2e2e2c;--c1:#3987e5;--c2:#d95926;--c3:#199e70;--c4:#c98500;--node:#d9d8d2;}}
-:root[data-theme="dark"]{--bg:#141413;--surface:#1a1a19;--ink:#fff;--ink2:#c3c2b7;--muted:#8a8984;--line:#2e2e2c;--c1:#3987e5;--c2:#d95926;--c3:#199e70;--c4:#c98500;--node:#d9d8d2;}
-body{background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;margin:0;padding-block:24px;padding-inline:20px}
-.wrap{max-width:1180px;margin:0 auto}
-h1{font-size:22px;margin:0 0 4px;font-weight:650;letter-spacing:-.01em}
-.sub{color:var(--ink2);margin:0 0 16px;font-size:14px}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
-button{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:7px 12px;border-radius:8px;font-size:13px;cursor:pointer}
-button[aria-pressed="true"]{border-color:var(--ink);font-weight:600}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px;overflow-x:auto}
-svg{display:block;min-width:1000px;width:100%;height:auto}
-.link{fill:none;opacity:.42;transition:opacity .15s}
-.link:hover,.link.hl{opacity:.85}
-.node rect{fill:var(--node)}
-.lbl{font-size:11.5px;fill:var(--ink);paint-order:stroke;stroke:var(--surface);stroke-width:3px;stroke-linejoin:round}
-.lbl .v{fill:var(--ink2)}
-.tip{position:fixed;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;max-width:320px;z-index:5}
-.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:12.5px;color:var(--ink2);margin-top:10px}
-.legend span i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:6px}
-.kpi{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
-.kpi div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-width:150px}
-.kpi b{display:block;font-size:20px;font-weight:650}
-.kpi small{color:var(--ink2)}
-details{margin-top:16px;color:var(--ink2);font-size:13px}
-table{border-collapse:collapse;font-size:12.5px;margin-top:8px;width:100%}
-td,th{border-bottom:1px solid var(--line);padding:4px 8px;text-align:left}
-td:last-child,th:last-child{text-align:right}
-.note{color:var(--muted);font-size:12px;margin-top:10px}
-</style>
-<div class="wrap">
-<h1>Куда уходит плата собственника: тариф ООО «УЭН «Эталон»</h1>
-<p class="sub">наб. Марка Шагала, 13 · решение ОСС от 28.01.2026 (вопросы 6, 7, 9, 10) · руб. с 1 м² в месяц, с НДС</p>
-<div class="row" role="group" aria-label="Тип помещения">
-  <button id="bFlat" aria-pressed="true">Квартира / нежилое</button>
-  <button id="bPark" aria-pressed="false">Машино-место / кладовая</button>
-  <span style="color:var(--ink2);font-size:12.5px;margin-left:6px">наведите на поток — подробности и сумма по дому в месяц</span>
+*{box-sizing:border-box}[hidden]{display:none!important}
+:root{--ink:#172e3b;--muted:#506774;--line:#dce4e4;--accent:#0f6958;--green:#06735b;--weak:#e4f4ef;--rise:#b4482b;--bg:#f4f6f6;--white:#fff;--dark:#113f41}
+body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+a,button,input,select{color:inherit;font:inherit}button,input,select{background:var(--white);border-radius:8px;border:1px solid #cdd9da;min-height:38px;padding:8px 12px;max-width:100%}input,select{font-weight:550;font-size:15px;display:block;width:100%;margin-top:5px;color:var(--ink)}
+button,select,summary{cursor:pointer}button{font-weight:600;font-size:14px}button:hover,a:hover{color:var(--green);border-color:#62a998}input:invalid{border-color:var(--rise)}:focus-visible{outline:3px solid #38a0a9;outline-offset:2px}
+.wrap{width:min(1190px,94%);margin:auto}header,.bar,.title,.brand,nav,.buttons,.segments,#edit,.key,.tag{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.title,.bar{justify-content:space-between}header{padding:16px 0;border-bottom:1px solid var(--line)}.brand{font-weight:700;font-size:18px;gap:8px;letter-spacing:-.3px}nav{gap:18px;font-size:14px;color:var(--muted)}nav a{text-decoration:none}nav button{font-size:13px;padding:6px 12px;min-height:32px}
+.title{margin:24px 0 16px}.over{letter-spacing:1.55px;color:var(--accent);font-size:11.5px;font-weight:700}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,37px);letter-spacing:-1.3px;line-height:1.2;margin-top:3px}h2{font-size:22px;letter-spacing:-.5px}h3{font-size:17px}
+.segments{background:#e5ecec;gap:3px;padding:4px;border-radius:10px;width:fit-content}.segments button{min-height:32px;padding:5px 12px;background:none;border:0;color:#455d65;font-size:13px}.segments button[aria-pressed=true]{background:#fff;box-shadow:0 1px 5px #0e373b17;color:#103e40}
+#types button{font-size:15px;min-height:36px;padding:6px 17px}#types button[aria-pressed=true],#edit{color:white;background:var(--dark)}
+.toolbar{display:grid;grid-template-columns:minmax(120px,0.6fr) 3fr auto;gap:14px;align-items:end}label{min-width:0;font-size:13px;font-weight:500;color:var(--muted)}#edit{align-items:center;justify-content:center;height:40px;padding-inline:20px;gap:9px}#edit:hover{background:#15645a}
+.panel,.tile{padding:20px 24px;border:1px solid var(--line);border-radius:16px;background:white;margin-top:16px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr) 1.15fr;gap:12px;margin-top:18px}.tile{margin:0;padding:16px 19px;position:relative;min-width:0}.tile span{color:var(--muted);font-size:14px;display:block}.tile strong{font-size:clamp(24px,2.1vw,30px);letter-spacing:-.8px;font-weight:650;display:block;margin:4px 0;line-height:1.15}.tile small{font-size:13px;color:var(--muted);margin-left:4px;font-weight:500;letter-spacing:0}.tile div{font-weight:500;font-size:15px}.tile.reference{border-color:#99acba}.tile.chosen{background:#e6f4ee;border-color:#c3e3da}.tile.chosen strong{color:#075945}.tile.saving{color:#fff;background:var(--dark);border-color:transparent}.tile.saving span,.tile.saving small{color:#cbebe4}.tile.saving strong{color:#8cf0cd}.tile.saving.increase{background:#71351f}.tile.saving.increase *{color:white}
+.hint,#message,footer{font-size:13px;color:var(--muted);line-height:1.55}.hint{margin-top:4px}#message{margin:9px 3px 4px}#message b{color:#193d47}.warn,#error{background:#fff0df;border-radius:8px;color:#903d1d;padding:10px 14px;margin-top:12px}.positive{color:var(--green)}.negative{color:var(--rise)}
+.key{gap:9px 22px;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.tag{gap:7px}.tag i{width:11px;height:11px;border-radius:3px}#basis{margin-top:8px}.graphic{padding-bottom:15px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:12px 0}.fields label{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:7px 0;font-size:14px}.fields input,.fields select{width:43%;flex-shrink:0;margin:0;font-weight:500}.fields input{text-align:right}#live,.callout{border-radius:9px;padding:11px 15px;background:#eff5f5;font-size:14px;color:#2c4e5e}.callout{margin:14px 0}
+.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;margin:10px 0}th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 12px}th:first-child,td:first-child{text-align:left;white-space:normal;min-width:155px}thead th{font-weight:600;background:#eff4f5;font-size:13px;color:#49616d}tr.sub td{background:#f6f9f9;color:#45616c;font-size:13px}tr.sub td:first-child{padding-left:34px}tbody .tot td,tfoot td{font-weight:bold;background:#edf6f1}td input{margin:0 0 0 auto;width:94px;text-align:right;font-size:14px;min-height:30px;padding:4px 6px}
+td button{border:0;padding:0;text-align:left;background:none;min-height:21px}td button:before{content:'＋';color:var(--accent);margin-right:9px}td button[aria-expanded=true]:before{content:'−'}
+td strong,td button{font-weight:600}td .hint{font-size:12px}#annual{font-size:15px;margin-top:14px;font-weight:600}.sources{font-size:14px;color:var(--muted)}summary{font-size:16px;font-weight:600;color:var(--ink)}.sources p{margin:12px 0}.sources a{color:var(--accent)}footer{padding:20px 0 50px}
+.mobile{display:none}.big{font-size:18px;font-weight:600}.right{text-align:right}
+@media(max-width:980px){.tiles{grid-template-columns:1fr 1fr}.toolbar{grid-template-columns:140px 1fr auto}.fields{grid-template-columns:1fr}.segments button{padding:5px 8px}#types button{font-size:14px;padding:6px 12px}.panel{padding:15px}.bar{gap:10px}nav{gap:10px}}
+@media(max-width:740px){nav{font-size:12px}nav button{font-size:12px}header{padding:12px 0}.title{margin-top:16px}.toolbar{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:10px}.includeBox{grid-column:1/3;grid-row:2}#edit{grid-column:2;grid-row:1}.tiles{gap:7px}.tile{padding:12px}.tile small{font-size:11px}.tile span,.tile div{font-size:12px}.tile strong{font-size:clamp(17px,5.2vw,23px)}.buttons{gap:8px}.segments{gap:1px;padding:3px}#types{width:100%}#types button{font-size:12px;padding:4px 5px;flex:1 0 auto}.segments button{font-size:12px;padding:5px 8px}h2{font-size:19px}.big{font-size:16px} .key{display:none}.fields label{flex-wrap:wrap;gap:4px}.fields label>*{width:100%}.wrap{width:94%}#flow{margin-top:12px}td,th{padding:8px 6px}table{font-size:12px}td:first-child,th:first-child{min-width:118px}#table .hint{font-size:12px}.callout{font-size:13px}}
+@media print{@page{size:A4 landscape;margin:10mm}body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact;font-size:11px}.wrap{width:100%}header nav,button:not([aria-pressed=true]),#editor,#edit,.sources,.mobile,footer{display:none!important}.tiles{grid-template-columns:repeat(4,1fr)}.tile{padding:10px}.tile strong{font-size:22px}.toolbar{grid-template-columns:repeat(3,1fr)}.toolbar label:nth-child(n){grid-column:auto;grid-row:auto}header,.title,.panel{padding:5px;margin:5px 0}.graphic{break-inside:avoid}#details{break-before:page}#flow svg{display:block;max-height:335px}.key{display:flex}.tile span,.tile div,td,th,.hint,#message,.callout{font-size:11px}td,th{padding:5px}h1{font-size:23px}h2{font-size:17px}.tablewrap{overflow:visible}td button{display:inline!important;font-size:11px}tr{break-inside:avoid}.panel:has(#payments){break-inside:avoid}input,select{border:none;appearance:none;padding:0;min-height:15px}#maps,#bases,#units{display:none}}
+#expand{min-height:36px;font-size:13px;color:var(--accent)}button:disabled{opacity:.55;cursor:default}
+@media(min-width:741px) and (max-width:1170px){#flow svg{min-width:925px}#flow{overflow:auto}}
+@media(max-width:740px){.tile strong{overflow-wrap:anywhere}.mobile .pair{font-size:14px}.segments{max-width:100%}.fields label input,.fields label select{width:100%}}
+@media print{body{zoom:.88}.graphic{page-break-inside:avoid}#flow svg{max-height:300px;min-width:0}#flow{overflow:visible}.bar #expand{display:none!important}.tablewrap{overflow:visible}}
+#results.invalid>div,#results.invalid>section:not(:has(#payments)),#results.invalid .sources,#results.invalid footer,#results.invalid #annual,#results.invalid #addnote,#results.invalid #payments :is(thead,tbody) tr>:nth-child(n+3),#results.invalid #payments tfoot{display:none}
+#results.invalid .tablewrap::before{content:'Проверьте площадь объектов. Итоги скрыты до исправления.';color:var(--rise)}
+#live{position:sticky;bottom:8px;box-shadow:0 2px 6px #324b5520;background:#e1f3eb}
+#summary strong{overflow-wrap:anywhere}
+
+@media print{
+ #details button[data-group]{display:inline!important;color:var(--ink);font-size:11px;min-height:0}
+ #details button[data-group]:before{display:none}
+ #details th,#details td,#payments th,#payments td{padding:3px 6px;font-size:11px}
+ #details td .hint{display:inline;margin-left:10px;font-size:10px}
+ #details .hint,.callout,#annual,#addnote{margin:4px 0;padding:3px 5px}
+ #details h2,#annual{font-size:14px}
+ #details table,#payments{margin:4px 0}
+ #payments input{font-size:11px;min-height:0}
+ #details .bar .hint{display:none}
+ #details,.panel:has(#payments){padding:8px 12px}
+ #payments td,#payments th{font-size:12px}
+}
+
+.treeBar{padding-bottom:14px;margin-bottom:12px;border-bottom:1px solid var(--line);gap:8px}
+#views button,#sources button{font-size:14px;padding:7px 14px}
+#views button[aria-pressed=true]{color:white;background:#143f43}
+.treeHint{margin:8px 0 12px;min-height:20px;font-size:13px;color:var(--accent)}
+.treeScroll{overflow:auto}
+#tree svg{width:100%;display:block;min-width:1000px}
+.treeHead{font-size:13px;letter-spacing:1px;font-weight:650;fill:#536c79}
+.treeLabel,.treeSub,.treeTotal{paint-order:stroke;stroke-linejoin:round;stroke:#ffffffed;stroke-width:4px;fill:#122e44}
+.treeLabel{font-weight:650;font-size:16px}
+.treeSub{font-size:15px;fill:#354d5b}
+.treeTotal{font-size:22px;font-weight:750}
+.tightened{font-size:14px}
+.treeNode{cursor:pointer;outline:none}
+.treeNode:focus-visible text,.treeNode[aria-pressed=true] text{fill:#005b52;text-decoration:underline}
+.leaf,.leafVal{font-size:15px;fill:#152f40}.leafVal{font-weight:650}
+.smallLeaf{font-size:14.5px}.percent{font-size:14px;fill:#546c7c}
+.stream{opacity:.42;cursor:pointer}
+.stream.lit{opacity:.8}.stream.dim{opacity:.075}.treeNode.dim{opacity:.26}
+.compactTree{display:none}.treeLine,.compactTree summary{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}
+.compactTree b{white-space:nowrap;margin-left:auto}
+.compactTree>details{border-left:4px solid var(--cat);margin:8px 0;padding-left:9px}
+.compactTree summary{padding:7px 0}.compactTree summary::before{content:'＋';color:var(--cat)}.compactTree details[open]>summary:before{content:'−'}
+.compactTree details details{padding-left:12px;border-top:1px solid var(--line)}
+.treeLine{padding:4px 0 4px 16px}
+@media(max-width:740px){.compactTree{display:block}.treeHint{display:none}.treeScroll:before{display:block;content:'Прокрутите схему вправо или раскройте работы в списке ниже.';font-size:13px;color:#4f6975;padding:9px 0}#tree .treeScroll svg{min-width:820px}.treeBar .segments button{font-size:12px!important;padding:5px 7px!important}.treeBar .segments{width:100%}.treeBar .segments button{flex-grow:1}.treeBar{padding-bottom:8px}}
+@media print{.treeHint,.treeBar,.compactTree,.treeScroll:before{display:none}.treeScroll{overflow:visible}#tree svg{min-width:0;max-height:405px}#tree .treeNode{opacity:1}#tree .stream{opacity:.42}#tree .treeNode text{text-decoration:none}.graphic:has(#tree:not([hidden])){break-before:page}.graphic:has(#tree:not([hidden])) svg{max-height:735px}}
+
+@media screen and (max-width:820px){#fit{display:none}}
+body:has(#overview[open]){overflow:hidden}
+#overview{color:inherit;border:0;padding:0;width:100vw;height:100dvh;max-width:100%;max-height:100%;background:#fff}
+#overview .graphic{display:grid;grid-template-columns:1fr auto 1fr;grid-template-rows:auto minmax(0,1fr);align-items:center;gap:6px 12px;padding:8px 18px;margin:0;height:100%;border:0;box-shadow:none}
+#overview .bar{display:contents}
+#overview #views,#overview #key,#overview #basis{display:none}
+#overview #sources{grid-row:1;grid-column:2}
+#overview .buttons{grid-row:1;grid-column:3;justify-self:end}
+#overview #tree{height:100%;grid-row:2;grid-column:1/-1;display:grid;grid-template-rows:auto minmax(0,1fr)}
+#overview .treeHint{text-align:center;margin:0 0 4px;line-height:20px;min-height:20px}
+#overview #tree svg{width:100%;height:100%;min-width:0}
+#overview .treeScroll{overflow:hidden}
+#overview h2{font-size:18px}
+#overview #fit{display:inline-block}
+@media(max-width:1120px){#overview .graphic{grid-template-columns:1fr auto;padding:6px 10px}#overview #sources{grid-column:1}#overview .buttons{grid-column:2}#overview .bar>div:has(h2){display:none}}
+@media(max-width:740px){#overview .graphic{display:flex;flex-direction:column;overflow:auto}#overview #tree{width:100%;flex:1}#overview .treeScroll:before,#overview .compactTree{display:none}}
+@media print{#fit{display:none}}
+
+.includeBox{display:grid;gap:6px;align-self:center}
+.includeBox label{display:flex;gap:10px;align-items:flex-start;color:var(--ink);font-size:14px;cursor:pointer}
+.includeBox input{appearance:auto;min-height:0;width:17px;height:17px;flex-shrink:0;margin:2px 0 0;padding:0;accent-color:#11655a;cursor:pointer}
+#reviseRow{margin-left:27px;color:#425962;font-size:13px}
+#againstLabel,#comparisonChoice{display:flex;align-items:center;gap:8px}
+#againstLabel select,#bases{margin:0;width:auto;font-size:14px}
+#overview #againstLabel{font-size:0;gap:0}
+#overview #againstLabel select{font-size:13px;max-width:175px}
+#overview:has(#againstLabel:not([hidden])) .graphic{grid-template-columns:1fr auto auto}
+#key:empty{display:none}
+.treeDelta,.deltaTotal{font-size:15px;font-weight:650}.zeroName{font-size:15px;fill:#415664}
+.treeLine small{display:block;text-align:right;font-size:12px}
+.pairNote{font-size:12px!important;font-weight:500;line-height:1.35;margin-top:3px}
+#flow{margin-top:16px}
+.comparisonRow{display:grid;grid-template-columns:1.3fr 1fr 1fr .8fr;gap:28px;align-items:center;border-bottom:1px solid var(--line);padding:12px 16px}
+.comparisonRow>*:not(:first-child){text-align:right}
+.comparisonRow.colhead{color:#486370;font-size:13px;font-weight:600;background:#f4f7f8;padding-block:9px}
+.comparisonSum{font-size:20px;line-height:1.25;color:#193643;background:#eef5f3}
+.rail{margin-top:5px;height:7px;border-radius:4px;background:#eef2f5}
+.rail i{display:block;background:#6596d0;border-radius:4px;height:100%}
+.endAmt i{background:#157c77}
+.movement{display:grid;justify-items:end}
+.movement small{font-size:12px}
+.savingAmt{color:#006950}.riseAmt{color:#ae3f15}.sameAmt{color:#58717c;font-size:13px}
+.part>span{font-weight:550}
+@media(max-width:1120px){#overview:has(#againstLabel:not([hidden])) .graphic{grid-template-columns:1fr auto}}
+@media(max-width:820px){#comparisonChoice,#againstLabel{flex-wrap:wrap;font-size:13px}#comparisonChoice{width:100%}#bases,#againstLabel select{width:100%;font-size:13px}#againstLabel{flex-grow:1}.comparisonRow{font-size:13px;gap:10px;padding:10px 0}.includeBox label{font-size:13px}}
+@media(max-width:560px){
+ .comparisonRow{grid-template-columns:1fr 1fr 1fr;gap:7px 10px;padding:10px 7px}
+ .comparisonRow>*:first-child{grid-column:1/-1;color:var(--ink);font-size:14px}.comparisonRow.colhead>span:first-child{display:none}
+ .comparisonRow.colhead{font-size:12px;line-height:1.2}
+ .movement small,.sameAmt{font-size:11px}.part .amount{font-size:13px}
+ #reviseRow{margin-left:14px}#againstLabel{width:100%}
+}
+@media print{.includeBox input{display:none}.includeBox{display:none}#againstLabel{display:none}#flow .comparisonRow{padding:5px 8px;line-height:1.15;font-size:12px}.rail,.movement small{display:none}.treeDelta{font-weight:700}}
+
+#granularity{gap:2px;flex-shrink:0}
+#granularity button[aria-pressed=true]{color:#fff;background:#124b4a}
+#granularity button{font-size:13px;line-height:1.2}
+
+#overview #granularity{display:none}
+@media(max-width:740px){#granularity{width:100%;display:grid;grid-template-columns:1fr 1fr}.graphic .buttons:has(#granularity:not([hidden])){width:100%;justify-content:space-between}}
+@media print{#granularity,#seeWork{display:none}}
+
+@media(min-width:741px){.toolbar{grid-template-columns:170px 1fr}}
+@media(max-width:740px){.toolbar{grid-template-columns:1fr}.toolbar .area{width:min(100%,205px)}.includeBox,#billControls{grid-column:1}}
+
+
+#billing{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:15px 0}
+#billing .segments button[aria-pressed=true]{background:var(--dark);color:white}
+#billControls{align-self:center;gap:4px;display:grid}
+#billControls b{font-size:15px}#billControls label{display:flex;gap:8px;align-items:center;color:var(--ink);cursor:pointer}
+#billControls input{min-height:0;width:17px;height:17px;accent-color:#11655a;margin:0}
+#billControls .hint{font-size:13px}
+#billHelp{padding:9px 14px;border-left:3px solid #148477;background:#eff8f5;line-height:1.55}
+@media(max-width:740px){
+ #billing{display:block;margin:10px 0}#billing .segments{width:100%;display:grid;grid-template-columns:1fr 1.5fr}
+ #billing .segments button{font-size:13px;padding:5px 3px}
+ #billControls{grid-column:1/3;grid-row:2}
+ #results.receipts .comparisonSum{font-size:16px}
+}
+@media print{#billing,#billControls label{display:none}#summary.actual .tile strong{font-size:22px}}
+
+
+/* Элементы управления и состояния, общие для всех экранов. */
+@media(min-width:1041px){html{scrollbar-gutter:stable}}
+body{overflow-wrap:anywhere;-webkit-text-size-adjust:100%}
+button,summary,select,input,nav a{touch-action:manipulation;scroll-margin-block:14px}
+button,input,select,summary,.segments button{transition:background-color .15s,color .15s,box-shadow .15s,border-color .15s}
+:is(.stream,.treeNode){transition:opacity .13s ease}
+:is(input,select):focus{border-color:var(--accent);box-shadow:0 0 0 3px #1470631a}
+#size,.areaInput{font-size:16px;min-height:42px}
+input[aria-invalid=true]{border-color:var(--rise);background:#fff6f1}
+.areaError{color:#943b23;font-size:13px;font-weight:500;line-height:1.35;display:block;white-space:normal;max-width:160px}
+.areaError:not(:empty){margin:5px 0}
+#results.pending :is(#summary,#message,.graphic,#details,#annual,#addnote,#payments tfoot,#payments tbody td:nth-child(n+3)){opacity:.22;user-select:none;pointer-events:none}
+#results.pending #payments tbody td:nth-child(n+3){visibility:hidden}
+body:has(#results.pending) #feeInfo{visibility:hidden}
+#results.pending .graphic{pointer-events:none}
+#results.pending .tablewrap::before{content:'Исправьте площадь, чтобы пересчитать суммы.';display:block;color:#943b23}
+#results.pending #payments td:has(.areaError:not(:empty)){vertical-align:top}
+#results.pending #payments .areaError{max-width:120px}
+:is(.segments,nav,.buttons,.toolbar,.tile,.bar,.title,.comparisonRow)>*{min-width:0}
+#maps,.segments,.buttons{max-width:100%}
+.bar>.buttons>label{min-width:0}
+#maps button{min-height:44px}
+#details td button{min-height:36px;width:100%}
+#details td:has(button){padding-block:3px}
+#payments input{min-width:0;max-width:110px;width:100%}
+.sources summary{min-height:40px;line-height:1.4;padding-block:9px}
+#trace{min-height:2.9em;line-height:1.45}
+#overview #trace{min-height:20px}
+#tree .treeNode:focus-visible{outline:none}
+#tree .treeNode:focus-visible rect:first-child{stroke:#072f34;stroke-width:2}
+#tree svg{min-width:0}
+#mobileScheme,.mobileNote,.mobileHeading{display:none}
+#summary .tile div,#summary .tile span,.comparisonRow>*{overflow-wrap:anywhere}
+.shareFeedback{position:fixed;inset:auto 12px max(16px,env(safe-area-inset-bottom));margin:auto;width:max-content;max-width:calc(100% - 24px);z-index:5;padding:11px 16px;border-radius:10px;font-weight:600;box-shadow:0 4px 18px #122e4430;background:var(--dark);color:white;pointer-events:none}
+.shareFeedback:empty{display:none}
+@keyframes enter{from{opacity:.85;transform:translateY(3px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ .shareFeedback:not(:empty),.compactTree details[open]>.branchBody{animation:enter .18s ease-out}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+@media(hover:hover){
+ summary:hover,td button:hover{color:var(--accent)}
+ .segments button:not([aria-pressed=true]):hover{background:#ffffffa8;color:var(--dark)}
+}
+@media(pointer:coarse){
+ .segments button,#types button,nav a,nav button,button,input:not([type=checkbox]),select,#details td button,summary,.includeBox label,#billControls label{min-height:44px}
+}
+@media screen and (max-width:1150px){
+ .comparisonRow{gap:14px}
+ :is(.graphic,.panel) .bar{gap:10px}
+ #againstLabel,#comparisonChoice{max-width:100%}
+ .buttons{gap:6px}
+ .tile{padding:14px}
+ .tile div{font-size:14px}
+ #payments,#table table{font-size:13px}
+ #payments :is(th,td),#table :is(th,td){padding-inline:7px}
+ #payments :is(th,td):first-child{min-width:105px}
+ #payments th,#table th{white-space:normal}
+ #payments th:last-child,#table th:last-child{max-width:170px}
+}
+@media screen and (max-width:1040px){
+ .wrap{width:min(94%,880px)}
+ .graphic .bar:not(.treeBar)>div:first-child{width:100%}
+ .graphic .buttons{width:100%;gap:8px;align-items:center}
+ .graphic .buttons:has(#granularity:not([hidden])){justify-content:start}
+ #tree .treeScroll,#tree .treeHint,.graphic #fit,.graphic #key{display:none}
+ #tree .compactTree{display:block}
+ #mobileScheme{display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--accent)}
+ #mobileScheme[aria-pressed=true]{background:#e8f4f1;border-color:#76aa9d}
+ #units{margin-left:auto}
+ #tree.wideTree .compactTree{display:none}
+ #tree.wideTree .treeScroll,#tree.wideTree .treeHint{display:block}
+ #tree.wideTree .treeScroll{overflow:auto;overscroll-behavior-inline:contain;max-height:68vh;max-height:68dvh;scroll-margin:10px;border-block:1px solid var(--line);background:#fff}
+ #tree.wideTree .treeScroll svg{min-width:1180px}
+ #tree.wideTree .treeScroll:before{display:none}
+ #tree.wideTree .treeHint{margin:8px 0;min-height:0}
+ #tree.wideTree .mobileNote{display:block;font-size:13px;margin:10px 0;color:var(--muted)}
+ .compactTree{margin-top:14px;line-height:1.35;color:var(--ink)}
+ .shareStrip{display:flex;height:13px;gap:2px;overflow:hidden;border-radius:4px;background:#fff;margin-bottom:12px}
+ .shareStrip i{display:block;min-width:2px}
+ .compactTree .category{border:1px solid var(--line);border-left:4px solid var(--cat);border-radius:8px;margin:8px 0;padding:0 10px}
+ .compactTree details details{padding:0}
+ .compactTree summary::-webkit-details-marker{display:none}
+ .compactTree summary:before,.compactTree details[open]>summary:before{content:none}
+ .compactTree summary,.compactTree .treeLine,.compactTree .single{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px 8px;min-height:48px;line-height:1.35;font-size:14px;padding:10px 0}
+ .compactTree summary{grid-template-columns:14px minmax(0,1fr) auto}
+ .compactTree summary:before,.compactTree details[open]>summary:before{display:block;content:'';border:solid var(--accent);border-width:0 2px 2px 0;width:7px;height:7px;transform:rotate(-45deg);transition:transform .15s}
+ .compactTree details[open]>summary:before{transform:rotate(45deg) translate(-2px,-2px)}
+ .compactTree .branchBody{border-left:1px solid var(--line);margin:0 0 6px 6px;padding-left:12px}
+ .compactTree .branchBody .branchBody{border:0;margin:0;padding:0}
+ .compactTree .treeLine{border-top:1px dashed #dbe3e3;color:#274452;font-size:13px}
+ .compactTree .mText{display:grid;gap:4px}
+ .compactTree b{font-size:14px;font-weight:650;text-align:right;white-space:normal;max-width:14ch;overflow-wrap:anywhere}
+ .compactTree .category>summary,.compactTree .single{font-size:15px;font-weight:650}
+ .compactTree small,.compactTree .sharePct{display:block;text-align:inherit;margin-top:3px;color:var(--muted);font-size:12px;font-weight:450}
+ .compactTree .miniTrack{height:5px;background:#eaf0f2;border-radius:3px;overflow:hidden}
+ .compactTree .miniTrack i{display:block;height:100%;min-width:1px;background:var(--cat);border-radius:3px}
+ .compactTree .branchBody>.treeLine .miniTrack{height:3px}
+ .compactTree .costDelta{font-weight:600;margin:0}
+ .compactTree .tinyLegend{font-size:13px;line-height:1.45;color:var(--muted);margin:7px 0}
+ .compactTree .noCharge{--cat:#738794}
+ #basis{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+ #tree:has(.compactTree)~#basis:empty{display:none}
+ #payments :is(td,th),#table :is(td,th){white-space:normal}
+ #results .comparisonRow{grid-template-columns:1.15fr 1fr 1fr .9fr;font-size:14px;gap:10px}
+ #results .comparisonRow.colhead{font-size:13px}
+ #results .comparisonSum{font-size:17px}
+ .comparisonRow>*{min-width:0}
+}
+@media screen and (max-width:960px){
+ .tablewrap{overflow:visible}
+ .tablewrap table,.tablewrap tbody,.tablewrap tfoot{display:block;margin:8px 0}
+ .tablewrap thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .tablewrap tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch;gap:4px 10px;padding:8px 11px;margin:7px 0;border:1px solid var(--line);border-radius:9px}
+ #payments :is(th,td),#table :is(th,td){padding:1px 0 4px;display:block;border:0;text-align:left;white-space:normal;min-width:0;font-size:14px;font-weight:600;background:none;line-height:1.35}
+ #payments td:first-child,#table td:first-child{grid-column:1/-1;padding-bottom:7px;border-bottom:1px solid #dfe7ea;align-self:center}
+ #payments td:not(:first-child),#table td:not(:first-child){display:flex;flex-direction:column;justify-content:space-between;font-size:15px}
+ #payments tbody td:first-child{grid-column:1/3;border:0;padding-bottom:0}
+ #payments tbody td:nth-child(2){grid-column:3/5;flex-direction:row;align-items:center;justify-content:flex-end;gap:7px;flex-wrap:wrap}
+ #payments td:not(:first-child)::before,#table td:not(:first-child)::before{content:attr(data-caption);font-size:12px;font-weight:500;line-height:1.3;color:#4b606c;margin:0 0 3px}
+ #payments tbody td:nth-child(2)::before{order:1;margin:0}
+ #payments .areaError{order:2;width:100%;text-align:right}
+ #payments td input{width:98px;margin:0}
+ .receipts #table tr{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #table tr.sub td.negative{color:var(--rise)}#table tr.sub td.positive{color:var(--green)}
+ #table tr.sub{border-left:3px solid #abc8cb;border-radius:5px;background:#f6f9fa;margin:2px 0 2px 8px}
+ #table tr.tot,#payments tfoot tr{background:#edf6f1;border-color:#c3dfda}
+ #table td button{min-height:40px;font-size:15px}
+ #table .mobileHeading,#paymentsCaption{display:block;line-height:1.45;font-size:13px;font-weight:600;color:var(--muted);margin:10px 0}
+}
+@media screen and (max-width:740px){
+ .title{margin:15px 0 10px;gap:13px}
+ .over{font-size:clamp(9px,2.4vw,10px);letter-spacing:.8px}
+ h1{font-size:clamp(22px,6.3vw,29px);letter-spacing:-.8px}
+ .panel{border-radius:13px;padding:13px;margin-top:12px}
+ .toolbar:not(:has(#edit)){grid-template-columns:1fr;gap:6px}
+ .toolbar:not(:has(#edit)) .area{display:flex;gap:10px;max-width:none;width:100%;align-items:center;justify-content:space-between;font-size:14px;flex-wrap:wrap}
+ .toolbar:not(:has(#edit)) #size{width:44%;max-width:180px;text-align:right;margin:0}
+ .toolbar .areaError{max-width:100%;flex-basis:100%}
+ .toolbar:not(:has(#edit)) #billControls{grid-column:1}
+ #billControls label,.includeBox label{align-items:center;gap:10px;font-size:14px;min-height:42px}
+ .includeBox{gap:1px}
+ #reviseRow{margin-left:14px;line-height:1.4}
+ .includeBox input,#billControls input{width:20px;height:20px;flex:0 0 20px;margin-top:0}
+ #billing{margin:10px 0}
+ #basisHint{display:none}
+ #billPeriod{font-size:14px}
+ #types,#views,#maps,#sources,#granularity,#billing .segments{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:2px}
+ #types{grid-template-columns:1fr 1.28fr 1fr}
+ #billing .segments{grid-template-columns:.75fr 1.35fr}
+ #sources:has([data-source=oss]:not([hidden])){grid-template-columns:1fr 1fr 1.3fr}
+ #types button,.segments button,.treeBar .segments button,#billing .segments button{font-size:13px!important;line-height:1.2;min-height:44px;padding:6px 4px!important}
+ .treeBar{gap:8px}
+ .graphic .buttons{gap:6px}
+ #againstLabel,#comparisonChoice{display:grid;grid-template-columns:1fr;gap:4px;min-width:0;width:100%}
+ #againstLabel select,#bases,.fields select,.fields input{font-size:16px;min-height:44px}
+ #seeWork,#expand{min-height:44px;flex:1}
+ #results .comparisonRow{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 9px;padding:10px 7px;font-size:14px}
+ .comparisonRow>*:first-child{grid-column:1/-1;color:var(--ink);font-size:14px}
+ .comparisonRow.colhead>span:first-child{display:none}
+ #results .comparisonRow.colhead{font-size:12px}
+ #results .comparisonSum{font-size:16px}
+ #tree .compactTree .category{padding-inline:9px}
+ .panel .bar>.hint{margin-top:0}
+ #message{margin-inline:0}
+}
+@media screen and (max-width:560px){
+ .tablewrap tr{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 8px}
+ #payments tbody td:first-child{grid-column:1}
+ #payments tbody td:nth-child(2){grid-column:2;gap:5px}
+ #payments td input{width:calc(100% - 23px)}
+ #payments td:not(:first-child),#table td:not(:first-child){font-size:14px}
+ .receipts #table tr{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .receipts #table td:last-child{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:baseline}
+}
+@media screen and (max-width:390px){
+ #recalc{font-size:12px}
+ .panel{padding:11px}
+ .treeBar .segments button,#types button{font-size:12px!important}
+ .compactTree .branchBody{padding-left:8px}
+ .compactTree .category>summary,.compactTree .single{font-size:14px}
+ .graphic #mobileScheme{padding-inline:8px;font-size:13px}
+ #results .comparisonRow{font-size:13px;gap:6px;padding-inline:4px}
+ #results .comparisonRow.comparisonSum{font-size:14px}
+ #copy{padding-inline:6px;font-size:12px}
+ #recalc{grid-column:1/-1;justify-self:end}
+ #origin{grid-column:1;justify-self:start}
+ #bases{font-size:13px}
+ @supports (font:-apple-system-body){#bases{font-size:16px}}
+}
+@media print{
+ #mobileScheme,.shareFeedback,.mobileNote,.compactTree,.mobileHeading,#billing,#billControls label{display:none!important}
+ #tree .treeScroll{overflow:visible;display:block}
+ #tree .treeScroll svg{min-width:0}
+ #payments input,#details button,.sources summary{min-height:0}
+ #summary .tile{box-shadow:none}
+ #details .tablewrap,#payments{overflow:visible}
+}
+
+@media print{
+ @page{size:A4 portrait;margin:9mm}
+ body{zoom:.8}
+ .wrap{width:100%;margin:0 auto}
+ header,.title{margin:0 0 4px;padding:4px 0}
+ .title .over, #billing,#reviseRow,#billControls,.includeBox,#basisHint,#fit,#keepFee,#mobileScheme,#editor,#edit,#granularity,#seeWork,.treeBar,.treeHint,.compactTree,.treeScroll:before,nav,#maps,#units,#comparisonChoice,#againstLabel,#expand,.sources,footer{display:none!important}
+ .toolbar{display:block;margin:4px 0}
+ .toolbar .area{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:650}
+ .toolbar input{width:110px;margin:0;font:inherit;}
+ .panel,#summary,#message{margin:6px 0}
+ #message,#billHelp{padding:2px 6px;font-size:11px}
+ .graphic:has(#tree:not([hidden])),.graphic{break-before:auto;page-break-before:auto;break-inside:avoid}
+ .graphic{padding:6px 7px}
+ .graphic:has(#tree:not([hidden])) svg,#tree svg{width:100%;min-width:0;max-height:785px}
+ .graphic:has(#tree:not([hidden])) .treeScroll{display:block;overflow:visible}
+ .tablewrap{overflow:visible}
+ .graphic .bar{margin:0}
+ #details{break-before:page}
+ #results.receipts:has(#flow:not([hidden])) #details,#results.receipts:has(#granularity button[data-depth="brief"][aria-pressed="true"]) #details{break-before:auto;page-break-before:auto}
+ #message,#basis,#billHelp,#details .hint,.key, #addnote,#annual{font-size:12px}
+ #details td,#details th,#payments th,#payments td{font-size:12px}
+ #tree svg{height:auto}
+ #details th,#payments th,#details td,#payments td{white-space:normal;overflow-wrap:anywhere;padding:4px 6px}
+ #payments input{width:65px;min-height:0;border:0}
+ #details h2,.panel:has(#payments) h2{font-size:17px}
+ .key{gap:4px 12px;font-size:11px;padding-top:5px}
+ #basis{font-size:11px;margin-top:3px}
+ #tree .treeNode,#tree .treeNode.dim{opacity:1!important}
+ #tree .stream{opacity:.42!important}
+}
+/* Архитектурная квитанция */
+:root{--ink:#1c261f;--muted:#526157;--line:#c8cec5;--green:#166649;--weak:#e6efdc;--bg:#f4f4ee;--dark:#17251e;--citron:#d6fa77;--accent:#325b43}
+body{font-family:"Segoe UI",Arial,sans-serif;line-height:1.45}
+.wrap{width:min(1210px,91%)}
+header.wrap{padding:17px 0;border-bottom:1px solid var(--ink)}
+.brand{font-size:23px;letter-spacing:-.9px;line-height:1.08;gap:12px}
+.brand small{display:block;font:500 12px/1.5 "Segoe UI",sans-serif;letter-spacing:0;color:var(--muted)}
+nav{gap:7px}nav button{display:inline-flex;align-items:center;gap:9px;border:1px solid #bdc5bb;background:transparent;min-height:44px;font-size:14px;color:var(--ink);border-radius:24px;padding:0 16px}
+nav svg{width:18px;height:18px;flex-shrink:0}button,select{transition:background .16s ease,color .16s ease,box-shadow .16s ease}button:hover,select:hover{border-color:var(--ink);background:#e2e8de;color:var(--ink)}
+button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #1f65cc;outline-offset:3px}
+.hero{display:grid;grid-template-columns: minmax(0, .87fr) minmax(0,1.13fr);gap:clamp(34px,5vw,85px);margin:38px 0 21px;align-items:stretch}
+#choose{display:flex;flex-direction:column;justify-content:center;min-width:0}
+.edition,.caption,.plate em,.sources em,.comparisonPair,.metric{font:600 12px/1.4 Consolas,"Courier New",monospace;text-transform:uppercase;letter-spacing:.06em}
+.edition{display:flex;gap:9px;align-items:center;color:#435249}
+.edition i{width:9px;height:9px;border-radius:50%;background:#60952d}
+h1{font-size:clamp(48px,4.6vw,72px);font-weight:650;line-height:1.08;letter-spacing:-.055em;margin:8px 0 27px}
+.segments,#types{display:flex;flex-wrap:wrap;border-radius:12px;padding:4px;background:#e6e9e1;gap:2px}
+#types{width:100%;background:transparent;padding:0;border-bottom:1px solid #abb8ab;border-radius:0;gap:0;flex-wrap:nowrap}
+#types button{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;border-radius:0;padding:8px 5px;line-height:1.2;font-size:clamp(13px,1.17vw,16px);font-weight:550;white-space:nowrap;letter-spacing:-.25px}
+#types button:nth-child(2){flex:1.3}
+#types svg{width:20px;flex-shrink:0;pointer-events:none}
+#types button[aria-pressed=true]{background:none;box-shadow:0 3px 0 0 var(--ink);color:var(--ink);font-weight:700}
+.segments button{min-height:39px;border-radius:8px;letter-spacing:-.08px;font-size:14px;color:#425147}
+.segments button:hover{background:#d6dfd3}
+.segments button[aria-pressed=true],#views button[aria-pressed=true],#granularity button[aria-pressed=true]{background:var(--dark);color:white;box-shadow:none}
+.setLine{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(98px,1fr);gap:18px;align-items:end;margin:24px 0 17px}
+#billing{display:block;margin:0}#billing .segments{width:100%;flex-wrap:nowrap;height:50px}#billing button{flex:1;padding:3px 6px}
+#billing .segments button:first-child{flex:1.25}
+#basisHint,#billPeriod{display:none}
+.caption{display:block;color:#506054;margin:0 0 7px;font-size:12px}
+#size{width:100%;height:50px;margin:0;padding:8px 14px;font-size:19px;border:1px solid #aeb8ac;border-radius:10px;background:#fcfcf8}
+#billControls,.includeBox{width:100%;display:grid;gap:3px;align-items:center;min-height:62px}
+#billControls label,.includeBox label{align-items:center;line-height:1.3;font-size:15px;min-height:32px;gap:10px;font-weight:550}
+#billControls input,.includeBox input{width:20px;height:20px;accent-color:var(--ink);flex-shrink:0;margin:0}
+#feeInfo{margin:0;padding-left:30px;font-size:13px;color:#516058}
+#feeOption[hidden]+#feeInfo{padding-left:0}
+#summary,#summary.actual{border-radius:21px;overflow:hidden;background:var(--dark);display:flex;flex-direction:column;justify-content:center;color:white;min-width:0;container-type:inline-size}
+.profit{position:relative;isolation:isolate;overflow:hidden;flex:1;background-color:var(--citron);color:var(--ink);display:flex;flex-direction:column;justify-content:center;background-image:radial-gradient(#9aba5e 0.6px, transparent .75px);background-size:16px 16px}
+.skyline{position:absolute;z-index:-1;bottom:-1px;right:-2%;height:100%;width:44%;filter:drop-shadow(0 1px 0 #d9ff90)}
+.profitText{padding:29px 32px;width:max-content;max-width:85%}
+.profitTitle{font-size:clamp(14px,2.7cqw,20px);line-height:1.2;letter-spacing:-.3px;font-weight:650}
+.figure{font-weight:700;line-height:1.05;font-size:clamp(42px,11.1cqw,82px);letter-spacing:-.07em;margin:7px 0 16px;white-space:nowrap;font-family:Arial,sans-serif}
+.figure small{font-size:.77em;letter-spacing:-.06em}
+#summary.huge .figure{font-size:7.7cqw}
+.metric{display:flex;align-items:center;gap:13px;letter-spacing:0;text-transform:none;font:600 clamp(13px,2.5cqw,17px)/1.2 "Segoe UI",sans-serif}
+.metric strong{padding:5px 11px;background:var(--ink);color:var(--citron);border-radius:22px;display:inline-block}
+.pager{padding:10px 32px 13px}
+.billrow{display:grid;grid-template-columns:1fr minmax(120px,auto);gap:4px 26px;align-items:center;padding:11px 0 12px}
+.billrow+.billrow{border-top:1px solid #405249}
+.btitle{font-size:15px;font-weight:500;line-height:1.15}
+.barCompare{width:100%;height:7px;background:#405249;border-radius:9px;overflow:hidden;grid-row:2;grid-column:1}
+.barCompare i{background:#eff2e9;display:block;height:100%;border-radius:9px}
+.cost{font-size:clamp(21px,4cqw,29px);font-weight:630;line-height:1.12;letter-spacing:-.035em;text-align:right;white-space:nowrap}
+.per{text-align:right;font-size:13px;color:#c1cdc4}
+.selected .barCompare i{background:var(--citron)}
+.selected .cost,.selected .btitle{color:var(--citron)}
+.comparisonPair{font-size:11px;letter-spacing:0;color:#d6dddb;border-top:1px solid #405249;padding-top:10px}
+#message{font-size:14px;color:#536258;margin:0 0 28px}
+#billHelp{background:none;padding:0 0 0 14px;border-left:3px solid #83a14c;font-size:14px;color:#536258}
+#message b{color:#2c3d32;font-weight:600}
+.panel{padding:25px 28px 23px;border:1px solid #d5dad0;border-radius:20px;background:#fff;margin-top:22px}
+.plate{display:flex;align-items:center;gap:14px;min-width:0}
+.plate em,.sources em{background:var(--citron);display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:28px;border-radius:30px;font-size:14px;letter-spacing:0;color:var(--ink)}
+h2,.plate h2{color:var(--ink);font-size:29px;letter-spacing:-1.1px;line-height:1.16}
+.graphic>.plate{margin:0 0 19px}
+#charttitle{font-size:20px;letter-spacing:-.4px}
+#scope,.treeHint,.hint{color:#526458}
+.treeBar{padding-bottom:14px;margin-bottom:16px}
+#views button,#sources button{font-size:14px}
+.treeLabel,.treeSub,.treeTotal{fill:#1b2b21}
+.treeHead{font-family:Consolas,monospace;fill:#536258}
+#key{padding-top:15px}
+#overview .plate{display:none}
+.rail i{background:#75889a}
+.endAmt i{background:#3e804f}
+.comparisonSum,.callout{background:#eff3ea}
+th{background:#eef1e8}
+.tot td,#payments tfoot td{background:#ebf6d5}
+.sources summary{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:650;letter-spacing:-.4px}
+.sources summary:after{content:'+';margin-left:auto;font-size:24px;font-weight:500}
+.sources[open] summary:after{content:'−'}
+.sources p{font-size:15px;line-height:1.58;color:#394b40;max-width:88ch}
+footer{padding:26px 0 40px}
+@media (min-width:761px) and (max-width:1090px){.hero{grid-template-columns:1fr 1.1fr;gap:26px}#types button{flex-direction:column;gap:4px}#billing button{font-size:13px}.setLine{gap:9px}.profitText,.pager{padding-inline:19px}.wrap{width:94%}#size{font-size:17px}.billrow{gap:5px 14px}.btitle{font-size:13px}}
+@media screen and (max-width:760px){
+ .wrap{width:92%}header.wrap{padding:13px 0}
+ .brand{gap:7px;font-size:20px}.brand>svg{width:32px;height:32px}.brand small{font-size:10px}
+ nav{gap:5px}nav button{width:42px;height:42px;min-height:42px;justify-content:center;padding:0}nav button span{display:none}
+ .hero{grid-template-columns:1fr;margin:22px 0 14px;gap:18px}
+ h1{font-size:clamp(38px,10.45vw,55px);margin:7px 0 11px}
+ .edition,.caption{font-size:11px}.edition{gap:7px}.edition i{width:7px;height:7px}
+ #types button{flex-direction:column;gap:4px;min-height:62px;font-size:14px;line-height:1.2}
+ #types button svg{width:21px;height:21px}
+ .setLine{margin:19px 0 9px;gap:10px;grid-template-columns:1.98fr minmax(84px,1fr)}
+ #size{height:46px;font-size:17px;padding:6px 11px}
+ #billing .segments{height:46px;display:flex;padding:3px}
+ #billing button{font-size:13px!important;flex-grow:1;min-height:40px}
+ #billControls,.includeBox{min-height:0;gap:0}#billControls label,.includeBox label{font-size:14px;min-height:38px;line-height:1.24}
+ #reviseRow{margin-left:0}#feeInfo{font-size:12px;line-height:1.25}
+ #summary,#summary.actual{border-radius:16px}
+ .skyline{max-width:41%}
+ .profitText{padding:21px 18px}
+ .profitTitle{font-size:clamp(13px,3.8vw,16px)}.metric{gap:8px}
+ .metric strong{padding:4px 8px}
+ .figure{margin:6px 0 12px;font-size:clamp(37px,11.3cqw,65px)}
+ .pager{padding:5px 18px 7px}.billrow{gap:4px 13px;padding:10px 0;grid-template-columns:1fr auto}
+ .cost{font-size:clamp(19px,5.6cqw,24px)}
+ .per{font-size:12px}.btitle{font-size:13px}
+ #summary.huge .cost{font-size:4.7cqw}
+ #message,#billHelp{font-size:13px;line-height:1.4;margin-bottom:18px}
+ .panel{border-radius:15px;margin-top:14px;padding:17px 14px}
+ .plate{gap:9px}.plate h2,h2{font-size:23px}
+ .plate em,.sources em{font-size:13px;min-width:36px;height:25px}
+ .graphic>.plate{margin-bottom:13px}
+ .treeBar{margin-bottom:13px}
+ #charttitle{font-size:18px;line-height:1.22}
+ .hint,#expl{font-size:13px;line-height:1.4}
+ .sources summary{font-size:17px;gap:9px}
+ .sources p{font-size:14px}
+}
+@media screen and (max-width:400px){
+ #types button{font-size:13px}#billing .segments button{font-size:12px!important;padding-inline:2px!important}
+ .panel{padding-inline:12px}
+ #billControls label{font-size:13px}.caption{font-size:10px}
+}
+@media screen and (max-width:345px){
+ #types button{font-size:12px}#billing .segments button{font-size:11px!important}
+ .setLine{grid-template-columns:2.2fr 1fr}
+ .profitText{padding-inline:13px}.profitTitle{font-size:12px}.metric{font-size:12px}
+ .hero{gap:15px}.pager{padding-inline:13px}
+ .plate h2,h2{font-size:21px}
+}
+@media print{
+ .hero{margin:8px 0;grid-template-columns:1fr 1fr;gap:24px}#summary{border-radius:12px}h1{font-size:35px;margin:6px 0}.profitText{padding:12px}.figure{font-size:40px}.pager{padding:6px 14px}.cost{font-size:18px}.billrow{padding-block:5px}.setLine{margin:10px 0}.panel{margin-top:8px}
+ #billing button[aria-pressed=false],.graphic>.plate,nav{display:none!important}
+ .plate h2{font-size:19px}#summary{break-inside:avoid}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+#results,#results>*{min-width:0}
+#summary.huge .figure{font-size:min(7.5cqw,63px)}
+@media screen and (max-width:370px){.cost{font-size:18px}.metric{font-size:11px}}
+@media print{.hero{zoom:.84!important}.hero #summary{margin:0}.hero input{max-height:30px}.hero .setLine{margin:2px 0}.hero h1{font-size:30px}}
+#summary{margin:0;align-self:stretch}
+#summary[inert]{opacity:.3;user-select:none}
+#size[aria-invalid=true]{border-color:#a44223;background:#fff2ed}
+.setLine{align-items:start}
+.area,.hero>*,#billing,.billrow>*{min-width:0}
+#types{flex-wrap:nowrap}
+#billing .segments{display:flex;gap:0}
+#billing .segments button{min-width:0;min-height:40px}
+#choose .area{width:100%;display:block}
+#feeOption,#reviseRow,.includeBox label{cursor:pointer;min-height:42px}
+#summary .cost{color:#fff}
+#summary .selected .cost{color:var(--citron)}
+#summary.wide .cost{font-size:clamp(14px,4.6cqw,25px)}
+#summary.wide .figure{font-size:min(7.5cqw,56px)}
+#summary .figure{white-space:nowrap}
+#summary .btitle{overflow-wrap:normal}
+#summary .metric strong{white-space:nowrap}
+#summary .metric{flex-wrap:wrap}
+#origin{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+@media screen and (max-width:760px){
+ header.wrap{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between}
+ header nav{display:flex;width:auto;flex-wrap:nowrap}
+ #copy,#print{display:inline-flex;width:44px;height:44px;padding:0}
+ #types button{padding-inline:1px}
+ #billing .segments button{padding-inline:2px;white-space:normal;line-height:1.15}
+ #billing .segments{padding:2px}
+ #billing .segments button{min-height:42px}
+ #summary .billrow{grid-template-columns:minmax(0,1fr) max-content}
+}
+@media screen and (max-width:355px){
+ #billing .segments button{font-size:12px!important}
+ #types button{font-size:12px!important}
+ #summary .metric{font-size:12px;gap:6px}
+}
+@media print{
+ #summary{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .hero .setLine{display:block}
+ .hero #size{width:100px;border:0;padding:0}
+ #types button[aria-pressed=false],.archiveLink{display:none!important}
+ .hero .profitTitle{font-size:14px}
+ .hero .figure{font-size:33px}
+ .hero .billrow{padding-block:6px}
+ #summary .cost{font-size:17px}
+ .hero .metric{font-size:12px}
+ .hero .btitle,.hero .per{font-size:12px}
+}
+.skyline{right:0;width:42%}
+
+</style></head>
+<body>
+<header class="wrap"><div class="brand"><svg aria-hidden="true" viewBox="0 0 44 44" width="42" height="42" fill="#19221e"><path d="M1 43V13L19 2V43ZM22 43V2L31 7V43ZM34 43V16L43 21V43Z"/><path d="M8 19V38M14 15V38" stroke="#dcff68" stroke-width="2.7"/></svg><div>Шагала, 13<small>Набережная Марка Шагала</small></div></div>
+<nav><button id="copy" aria-label="Скопировать ссылку" title="Скопировать ссылку"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l3-3A5 5 0 0 0 13 3l-1.72 1.71M14 11a5 5 0 0 0-7.07 0l-3 3A5 5 0 0 0 11 21l1.71-1.71"/></svg><span>Скопировать ссылку</span></button><button id="print" aria-label="Печать" title="Печать"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8V3H18V8M6 17H3V8H21V17H18M6 14H18V21H6ZM17 11H18"/></svg><span>Печать</span></button></nav></header>
+<main class="wrap">
+<div class="hero"><section id="choose"><div class="edition"><i></i> Проект жителей · декабрь 2026</div>
+<h1>Плата за дом</h1>
+<div class="segments" id="types" role="group" aria-label="Объект"><button data-obj="flat"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11L12 3L21 11M5 10V21H19V10M10 21V15H14V21"/></svg>Квартира</button><button data-obj="park"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12L6 5H18L21 12V18H3ZM3 12H21M6 15H8M16 15H18M5 18V20M19 18V20"/></svg>Машино-место</button><button data-obj="store"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8L12 3L21 8V17L12 22L3 17ZM3 8L12 13L21 8M12 13V22M7.5 5.5L16.5 10.5V14"/></svg>Кладовая</button></div>
+<div class="setLine"><div id="billing"><b class="caption">Основа сравнения</b><div class="segments" role="group" aria-label="Основа сравнения"><button data-basis="actual">По квитанции</button><button data-basis="estimates">По сметам</button></div><span class="hint" id="basisHint"></span></div>
+
+<label class="area"><b class="caption">Площадь, м²</b> <input id="size" class="areaInput" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" aria-describedby="sizeError" value="13.3"><span class="areaError" id="sizeError"></span></label></div>
+<div class="includeBox"><input id="extra" type="hidden" value="new">
+<label><input id="include" type="checkbox" checked><span id="inclLabel">Включить охрану, вывоз строительного мусора и «Умный дом»</span></label>
+<label id="reviseRow"><input id="revise" type="checkbox" checked>В нашем предложении оставить только охрану по сниженной ставке</label>
 </div>
-<div class="kpi" id="kpi"></div>
-<div class="card"><svg id="s" viewBox="0 0 1300 900" role="img" aria-label="Санкей-диаграмма распределения тарифа"></svg>
-<div class="legend"><span><i style="background:var(--c1)"></i>Содержание и текущий ремонт (ОСС, вопрос 6)</span><span><i style="background:var(--c2)"></i>Охрана (вопрос 7)</span><span><i style="background:var(--c3)"></i>Строительный мусор, 24 мес. (вопрос 9)</span><span><i style="background:var(--c4)"></i>«Умный дом» (вопрос 10)</span></div>
+<div id="billControls" hidden>
+<b id="billPeriod"></b>
+<label id="feeOption"><input id="keepFee" type="checkbox">Сохранить сбор за строймусор в предложении</label>
+<span id="feeInfo" class="hint"></span></div>
+</section><div id="summary" role="status" aria-live="polite" aria-atomic="true"></div></div>
+<div id="error" role="alert" hidden></div>
+<div class="shareFeedback" role="status" id="feedback"></div>
+<div id="results">
+<div id="message"></div>
+<dialog id="overview" aria-label="Состав тарифа целиком"></dialog>
+<section class="panel graphic"><div class="plate"><em>01</em><h2>Разбор платежа</h2></div>
+<div class="bar treeBar"><div class="segments" id="views" role="group" aria-label="Диаграмма"><button data-view="tree">Состав тарифа</button><button data-view="change">Изменение платы</button></div><div class="segments" id="sources" role="group" aria-label="Показать состав"><button data-source="bill" hidden>По квитанции</button><button data-source="oss">Смета ОСС</button><button data-source="uk">Расчёт УК</button><button data-source="plan" id="planPick">Наше предложение</button></div><label id="comparisonChoice" hidden>Сравнить суммы<select id="bases"><option value="oss">Смета ОСС → Наше предложение</option><option value="uk">Расчёт УК → Наше предложение</option><option value="revision">Смета ОСС → Расчёт УК</option></select></label></div>
+<div class="bar">
+<div><h2 id="charttitle">Из чего складывается разница</h2><div class="hint" id="scope"></div></div>
+<div class="buttons"><div class="segments" id="granularity" hidden role="group" aria-label="Детализация содержания"><button data-depth="brief">По строкам</button><button data-depth="work" id="workButton">По работам</button></div><button id="seeWork" hidden>Работы в предложении</button><label id="againstLabel" hidden>С чем сравнить<select id="against"><option value="oss">Со сметой ОСС от 28.01</option><option value="uk">С расчётом УК от 14.12</option></select></label><button id="mobileScheme" type="button" aria-controls="tree" aria-pressed="false" hidden>Схема</button><button id="fit" type="button" aria-haspopup="dialog">Схема целиком</button><button id="expand">Раскрыть работы</button><div class="segments" id="units" role="group" aria-label="Единицы"><button data-unit="rate">₽/м²</button><button data-unit="month">₽/мес.</button></div></div>
 </div>
-<details><summary>Таблица данных</summary><table id="tbl"></table></details>
-<p class="note">Источник: приложения № 2, 3, 5, 6 к протоколу ОСС № 1 от 28.01.2026. Суммы «по дому» — начисления с жилых, нежилых, машино-мест и кладовых по расчёту УК. Для сравнения: до решения ОСС тариф содержания составлял 110 руб/м², городская ставка Москвы на 2026 г. для дома с лифтом — 52,89 руб/м².</p>
-</div>
-<div class="tip" id="tip"></div>
-<script>
-// [section, line, flatValue, parkValue, houseRubMonth]
-const S = {
- c:'Содержание и текущий ремонт', o:'Охрана', m:'Строительный мусор', u:'«Умный дом»'
-};
+<div id="tree"></div><div id="flow"></div>
+<div class="key" id="key"></div><p class="hint" id="basis"></p>
+</section>
+<section class="panel" id="details">
+<div class="bar"><div><div class="plate"><em>02</em><h2>Ставки по статьям</h2></div><div class="hint">Нажмите на строку, чтобы увидеть расчёт. Знак «−» означает снижение.</div></div><div class="segments" id="maps" role="group" aria-label="Группировка работ"><button data-map="source">Исходная смета</button><button data-map="cost">Строки УК</button></div></div>
+<p class="callout" id="expl"></p>
+<div id="table"></div>
+</section>
+<section class="panel"><div class="bar"><div class="plate"><em>03</em><h2>Платёж за месяц</h2></div><span class="hint">Укажите площадь каждого объекта</span></div>
+<p class="mobileHeading" id="paymentsCaption"></p><div class="tablewrap"><table id="payments" aria-label="Платёж за месяц по объектам"><thead><tr><th>Объект</th><th>м²</th><th>Смета ОСС</th><th>Расчёт УК</th><th id="payplan">Наше предложение</th><th id="payref"></th></tr></thead>
+<tbody id="payrows"></tbody><tfoot id="paytotal"></tfoot></table></div>
+<p id="annual"></p><p class="hint" id="addnote"></p></section>
+<details class="panel sources"><summary><em>04</em> Источники и методика</summary>
+<p class="archiveLink"><a id="origin" href="smeta.html">Открыть исходную диаграмму «Смета ОСС» →</a></p>
+<p>Смета ОСС от 28.01.2026 по дому на наб. Марка Шагала, 13. Решение оспаривается. Ставки исходной диаграммы взяты из разделов и строк репозитория <a href="https://github.com/morfeusck/tarif-shagala13">tarif-shagala13</a>. <a href="https://msk.uk1.pro/buildings/shagal">Материалы собраний на сайте УК</a>. Для кладовой в исходном сравнении используется категория машино-мест и кладовых. Сверенные ставки доступны в режиме «По квитанции».</p>
+<p>Фактические начисления по дому 13. Для квартиры взяты ставки сентября 2026 года, для двух машино-мест и одной кладовой — ноября 2026 года. Площади можно менять. Это расчёт по ставкам выборки, без персональных данных и без переноса их на весь дом. Содержание показано одной строкой. Плата за «Умный дом» отдельно не указана. За строймусор начислено по квартире и кладовой. Суммы начислений округлены по строкам до копеек. Коммунальные услуги и ТКО в сравнении не участвуют.</p>
+<p>Расчёт «Эталона» от 14.12.2026, файл «Копия МШ13.xlsx», лист «Калькулятор МШ 13». Сравниваются колонки S и R. Уборка паркинга выделена отдельно. Суммы в колонках УК округлены по строкам. Для уборки в новой смете 386 290,53 ₽ делятся на 1 232,1 м². Ставка 313,52 ₽ округлена. </p>
+<p>Предложение собственника от 27.10.2026. Общая ставка проверена по декабрьским данным. В расчёте используются затраты K за месяц, кроме 50–53 и 57. В 26, 56 и 60 снят исходный множитель 1,15. Строка 59 учитывает две мойки по 161 491,50 ₽ плюс выбранные расходы, делённые на 12 и 1,22. К этим четырём строкам применяется выбранный рост. Потом добавляются надбавка и НДС 22%, учитывается корректировка по дому, сумма делится на 20 150,70 м² и прибавляется лимит ремонта. Округление общей ставки в конце. Проверка допущений требует смет и договоров.</p>
+<p>Бюджет уборки распределяется на 1 103,9 м² мест и выбранную долю от 128,2 м² кладовых. Для дома учитываются 18 918,3 м² обычных помещений, 1 103,9 м² мест, 128,2 м² кладовых.</p>
+<p>В расчёте УК разделены регулярное обслуживание теплопункта и подготовка к зиме (строки 25–26), передача пожарного сигнала и сигнализация (27–28), интернет и обслуживание диспетчерской связи (34–35), точки доступа и приводы дверей (37–38), мониторинг оборудования и приём заявок (48–49). Строка 27 помечена «не включен в договор», в строке 34 указано коммерческое предложение. Строки 34 и 47 содержат по 5 500 ₽ за связь для диспетчерской и лифтов. Число каналов и точки подключения требуют подтверждения. По строкам 37–39 нужно сверить перечень оборудования и границы обслуживания и ремонта. Наличие строки в смете само по себе не подтверждает выполнение работ.</p>
+<p>Доплаты в исходной смете и в сравнении с УК взяты по ОСС. Вариант их пересмотра предполагает охрану 40,85 / 218,62 ₽/м², прекращение строительного сбора после оформления решения, отсутствие платы за внедрение «умного дома» и нулевую плату за сервис до подтверждённого запуска. Круг плательщиков облачной услуги требует проверки. Сравнение не включает коммунальные услуги, КР СОИ и капремонт. Расчёт на год предполагает неизменные условия 12 месяцев.</p>
+</details>
+<footer>Шагала, 13 &nbsp; / &nbsp; Сравнение вариантов платы за содержание дома. Перерасчёт за прошедшие периоды ведётся отдельно.</footer>
+</div></main><script id="model">
+/* Общие данные с index.html и расчётом по строкам сметы УК. */
+const Tariff = (()=>{
+'use strict';
 const sections = [
  ['s1','Содержание помещений МОП','c',42.40,354.86],
  ['s2','Текущий ремонт','c',18.94,18.94],
@@ -106,87 +694,969 @@ const lines = [
  ['su','ТО систем умного дома (не работает)',2.24,2.24,45156],
  ['su','Облачный ресурс',0.57,0.57,11571],
 ];
-const col = {c:'var(--c1)',o:'var(--c2)',m:'var(--c3)',u:'var(--c4)'};
-const fmt = n => n.toLocaleString('ru-RU',{minimumFractionDigits:2,maximumFractionDigits:2});
-const fmt0 = n => n.toLocaleString('ru-RU',{maximumFractionDigits:0});
-let mode='flat';
-function build(){
-  const vi = mode==='flat'?3:4;
-  const svg=document.getElementById('s'); svg.innerHTML='';
-  const W=1300,H=900,nw=12,gap=6;
-  // level1 groups
-  const groups={}; let total=0;
-  sections.forEach(s=>{const v=s[vi]; if(v>0){groups[s[2]]=(groups[s[2]]||0)+v; total+=v;}});
-  const gKeys=['c','o','m','u'].filter(k=>groups[k]>0);
-  const secs=sections.filter(s=>s[vi]>0);
-  const lns=lines.map(l=>({sec:l[0],name:l[1],v:l[vi-1],house:l[4]})).filter(l=>l.v>0);
-  // scale by column with most gaps
-  const usable=H-40;
-  const scale=Math.min((usable-gap*(gKeys.length-1))/total,(usable-gap*(secs.length-1))/total,(usable-gap*(lns.length-1))/total);
-  function layout(items,x){let y=20; const out={}; items.forEach(it=>{const h=it.v*scale; out[it.id]={x,y,h,...it}; y+=h+gap;}); return out;}
-  // 4 columns: total, group, section, line
-  const xs=[8,250,500,790];
-  const A=layout([{id:'T',name:'Итого с 1 м² в месяц',v:total}],xs[0]);
-  const B=layout(gKeys.map(k=>({id:'g'+k,name:S[k],v:groups[k],cat:k})),xs[1]);
-  const C=layout(secs.map(s=>({id:s[0],name:s[1],v:s[vi],cat:s[2]})),xs[2]);
-  const D=layout(lns.map((l,i)=>({id:'l'+i,name:l.name,v:l.v,cat:secs.find(s=>s[0]===l.sec)[2],sec:l.sec,house:l.house})),xs[3]);
-  const links=[];
-  // T->group
-  let oy=A.T.y; gKeys.forEach(k=>{const t=B['g'+k]; links.push({s:A.T,t,sy:oy,ty:t.y,h:t.h,cat:k,name:S[k],v:groups[k]}); oy+=t.h;});
-  // group->section
-  const goff={}; gKeys.forEach(k=>goff[k]=B['g'+k].y);
-  secs.forEach(s=>{const t=C[s[0]]; const g=B['g'+s[2]]; links.push({s:g,t,sy:goff[s[2]],ty:t.y,h:t.h,cat:s[2],name:s[1],v:s[vi]}); goff[s[2]]+=t.h;});
-  // section->line
-  const soff={}; secs.forEach(s=>soff[s[0]]=C[s[0]].y);
-  Object.values(D).forEach(d=>{const s=C[d.sec]; links.push({s,t:d,sy:soff[d.sec],ty:d.y,h:d.h,cat:d.cat,name:d.name,v:d.v,house:d.house}); soff[d.sec]+=d.h;});
-  const ns='http://www.w3.org/2000/svg';
-  const g=document.createElementNS(ns,'g'); svg.appendChild(g);
-  links.forEach(l=>{
-    const x1=l.s.x+nw, x2=l.t.x, c=(x1+x2)/2;
-    const p=document.createElementNS(ns,'path');
-    p.setAttribute('class','link');
-    p.setAttribute('d',`M${x1},${l.sy} C${c},${l.sy} ${c},${l.ty} ${x2},${l.ty} L${x2},${l.ty+l.h} C${c},${l.ty+l.h} ${c},${l.sy+l.h} ${x1},${l.sy+l.h} Z`);
-    p.style.fill=col[l.cat];
-    p.addEventListener('mousemove',e=>tip(e,`<b>${l.name}</b><br>${fmt(l.v)} руб/м² · ${(100*l.v/total).toFixed(1)} % платы${l.house?`<br>по дому: ≈ ${fmt0(l.house)} руб/мес`:''}`));
-    p.addEventListener('mouseleave',hide);
-    g.appendChild(p);
-  });
-  [A,B,C,D].forEach((L,ci)=>{
-    const nodes=Object.values(L).sort((a,b)=>a.y-b.y);
-    // label y positions with collision resolution
-    const minSp = ci===3?12.5:14;
-    let ys=nodes.map(n=>n.y+Math.max(n.h,1)/2);
-    for(let i=1;i<ys.length;i++) if(ys[i]<ys[i-1]+minSp) ys[i]=ys[i-1]+minSp;
-    const over=ys[ys.length-1]-(H-8); if(over>0){ for(let i=ys.length-1;i>=0;i--){ ys[i]-=over; } for(let i=ys.length-2;i>=0;i--) if(ys[i]>ys[i+1]-minSp) ys[i]=ys[i+1]-minSp; }
-    nodes.forEach((n,i)=>{
-      const r=document.createElementNS(ns,'rect'); r.setAttribute('x',n.x); r.setAttribute('y',n.y); r.setAttribute('width',nw); r.setAttribute('height',Math.max(n.h,1)); r.setAttribute('rx',2);
-      r.setAttribute('class','node'); r.style.fill='var(--node)'; g.appendChild(r);
-      const cy=n.y+Math.max(n.h,1)/2, ly=ys[i];
-      if(Math.abs(ly-cy)>2){const ld=document.createElementNS(ns,'line'); ld.setAttribute('x1',n.x+nw); ld.setAttribute('y1',cy); ld.setAttribute('x2',n.x+nw+5); ld.setAttribute('y2',ly); ld.setAttribute('stroke','var(--muted)'); ld.setAttribute('stroke-width','.8'); g.appendChild(ld);}
-      const t=document.createElementNS(ns,'text'); t.setAttribute('class','lbl');
-      t.setAttribute('x', n.x+nw+7); t.setAttribute('y', ly+4);
-      if(ci===3) t.setAttribute('font-size','11');
-      t.innerHTML = `${n.name} <tspan class="v">${fmt(n.v)}</tspan>`;
-      g.appendChild(t);
-    });
-  });
-  // KPI
-  const k=document.getElementById('kpi');
-  const per = mode==='flat' ? {a:'60 м² квартира', m:60} : {a:'машино-место 13,3 м²', m:13.3};
-  k.innerHTML=`<div><b>${fmt(total)} руб/м²</b><small>итого в месяц</small></div>
-  <div><b>${fmt0(total*per.m)} руб</b><small>в месяц за ${per.a}</small></div>
-  <div><b>${fmt(groups.c)} руб/м²</b><small>содержание и текущий ремонт (было 110)</small></div>
-  <div><b>${mode==='flat'?'+45 %':'+330 %'}</b><small>${mode==='flat'?'рост содержания к 110 руб/м²':'содержание м/м к 110 руб/м²'}</small></div>`;
-  // table
-  const tb=document.getElementById('tbl');
-  tb.innerHTML='<tr><th>Раздел</th><th>Строка</th><th>руб/м²</th></tr>'+Object.values(D).map(d=>`<tr><td>${secs.find(s=>s[0]===d.sec)[1]}</td><td>${d.name}</td><td>${fmt(d.v)}</td></tr>`).join('')+`<tr><th colspan="2">Итого</th><th>${fmt(total)}</th></tr>`;
+// Строка сметы, колонка S, колонка R, затраты K за месяц.
+const costs = [
+  [9, 5.3, 5.76, 82747.42502026123],
+  [10, 1.6, 1.74, 24989.72235611889],
+  [11, 2.84, 2.24, 32125.3592491865],
+  [16, 9.04, 14.27, 205016.675663807],
+  [17, 2.73, 4.31, 61915.03605046971],
+  [18, 5.3, 2.96, 42448.37068937487],
+  [19, 0.19, 0.19, 2734.4262295081967],
+  [20, 3.31, 1.96, 28211.590163934427],
+  [21, 0.44, 0.59, 8454.098360655738],
+  [22, 8.45, 8.45, 121307.21400000002],
+  [23, 1.33, 0.35, 5000],
+  [24, 0.74, 1.25, 18000],
+  [25, 1.96, 1.17, 16800],
+  [26, 0.77, 1.16, 16627.11529348816],
+  [27, 0.3, 0.3, 4285.714285714285],
+  [28, 1.85, 1.1, 15819.476635514018],
+  [29, 2.67, 0, 0],
+  [30, 2.87, 0.66, 9414.671311475411],
+  [32, 1.87, 0.68, 9781.524590163935],
+  [33, 2.67, 0, 0],
+  [34, 0, 0.38, 5500],
+  [35, 1.83, 1.27, 18168.663934426237],
+  [36, 2.67, 0, 0],
+  [37, 2.95, 0.46, 6647.540983606557],
+  [38, 0.95, 0.95, 13639.344262295082],
+  [39, 0.86, 0.86, 12381.733021077283],
+  [40, 2.67, 0, 0],
+  [42, 4.36, 4.75, 68221.31147540984],
+  [43, 4.36, 2.92, 42000],
+  [44, 0.05, 0.05, 750],
+  [45, 0.26, 0.22, 3174.6031746031745],
+  [46, 2.67, 1.25, 18000],
+  [47, 0, 0.38, 5500],
+  [48, 0.57, 0.12, 1712.98],
+  [49, 0.56, 0.47, 6690.7],
+  [50, 2.8, 1.74, 24949.155161577324],
+  [51, 0.84, 0.52, 7534.644858796351],
+  [52, 20, 21.93, 315000],
+  [53, 2.67, 2.93, 42153.69222631901],
+  [55, 3.33, 0, 0],
+  [56, 11.94, 14.08, 202190.50285714335],
+  [58, 0.2, 0.21, 3000],
+  [59, 6, 4.73, 67937.71892076502],
+  [60, 18.57, 16.71, 239972.94489999997],
+  [61, 5.33, 4.27, 61390.36544850498],
+  [62, 3.33, 3.8, 54644.80874316939],
+  [63, 4, 2.79, 40000]
+];
+const objects=['flat','park','store'];
+const areas=[18918.30,1103.9,128.2];
+const round=x=>Math.round((x+1e-8)*100)/100;
+const sum=arr=>arr.reduce((a,b)=>a+b,0);
+const src=(i,code)=>round(sum(sections.filter(row=>row[2]===code).map(row=>row[i?4:3])));
+const oss=objects.map((_,i)=>src(i,'c')), uk=[136.93,450.45,450.45];
+const modes={target:'Наше предложение',custom:'Ваш расчёт'};
+const defaults={obj:'park',flat:60,park:13.3,store:4,extra:'none',compare:'oss',unit:'rate'};
+function setup(mode='target'){
+ if(!Object.hasOwn(modes,mode))throw Error('Неизвестный вариант расчёта.');
+ return {mode,base:'calc',method:'limit',clean:55195,share:0,mark:10,growth:0,repair:8,delta:0,rate:106,wash:0,mm:156,ss:106};
 }
-const tipEl=document.getElementById('tip');
-function tip(e,html){tipEl.innerHTML=html;tipEl.style.display='block';tipEl.style.left=(e.clientX+14)+'px';tipEl.style.top=(e.clientY+14)+'px';}
-function hide(){tipEl.style.display='none';}
-document.getElementById('bFlat').onclick=()=>{mode='flat';set();};
-document.getElementById('bPark').onclick=()=>{mode='park';set();};
-function set(){document.getElementById('bFlat').setAttribute('aria-pressed',mode==='flat');document.getElementById('bPark').setAttribute('aria-pressed',mode==='park');build();}
-build();
+const groups=[
+ ['Управление',[9,10,11]],['Техобслуживание и аварийная служба',[16,17,18,19,21]],['Сети и вентиляция',[20,22]],['Кондиционирование, ИТП и насосы',[23,24,25,26]],['Противопожарная защита',[27,28]],
+ ['Домофон, видеонаблюдение и доступ',[29,30,32,33,36,37,38,39,40]],['Диспетчеризация',[34,35,48,49]],['Лифты',[42,43,44,45,46,47]],
+ ['Текущий ремонт',[50,51,52,53]],['Уборка общих помещений',[55,56]],['Дератизация и мойка остекления',[58,59]],['Территория, освещение и снег',[60,61,62,63]]
+];
+const labels={
+ 9:'Зарплата управления',
+ 10:'Взносы с зарплат управления',
+ 11:'Прочие расходы управления',
+ 16:'Зарплата технических служб',
+ 17:'Взносы с зарплат техслужб',
+ 18:'Материалы для техобслуживания',
+ 19:'Учёт электроэнергии (АСКУЭ)',
+ 20:'ТО кабельных сетей',
+ 21:'Учёт воды и тепла (АСКУВТ)',
+ 22:'ТО общеобменной вентиляции',
+ 23:'Материалы для кондиционеров',
+ 24:'ТО кондиционеров',
+ 25:'ТО теплопункта и насосных станций',
+ 26:'Подготовка к отопительному сезону',
+ 27:'ТО станций передачи пожарного сигнала',
+ 28:'ТО пожарной сигнализации',
+ 29:'Материалы для домофонов',
+ 30:'ТО домофонов',
+ 32:'ТО видеонаблюдения',
+ 33:'Материалы для видеонаблюдения',
+ 34:'Интернет для диспетчерской связи',
+ 35:'ТО диспетчерской связи',
+ 36:'Материалы для СКУД',
+ 37:'СКУД · 30 точек доступа',
+ 38:'ТО приводов 8 дверей',
+ 39:'Ремонт и замена дверных приводов',
+ 40:'Материалы для запирающих устройств',
+ 42:'Обслуживание лифтов и аварийная связь',
+ 43:'Текущий ремонт лифтов',
+ 44:'Страхование лифтов',
+ 45:'Освидетельствование лифтов',
+ 46:'Материалы для лифтов',
+ 47:'Связь лифтов с диспетчерской',
+ 48:'Мониторинг инженерных систем',
+ 49:'Приём заявок жителей и лицензия',
+ 50:'Зарплата ремонтной службы',
+ 51:'Взносы с зарплат ремонтной службы',
+ 52:'Работы по текущему ремонту',
+ 53:'Материалы для текущего ремонта',
+ 55:'Материалы для уборки помещений',
+ 56:'Уборка общих помещений',
+ 58:'Обработка от грызунов и насекомых',
+ 59:'Мойка остекления',
+ 60:'Уборка территории',
+ 61:'Материалы для уборки территории',
+ 62:'Освещение фасада и двора',
+ 63:'Уборка и вывоз снега'
+};
+// Цены УК уже округлены по строкам. Для варианта собственников округляется общий итог.
+// В ЕПД нет разбивки содержания по видам работ. Сравниваем только сопоставимые строки.
+const invoices=[
+ {period:'Сентябрь 2026',service:157.33,guard:42.98,waste:22.31},
+ {period:'Ноябрь 2026',service:472.24,guard:229.99,waste:0,sample:13.3,total:10080.32},
+ {period:'Ноябрь 2026',service:472.24,guard:229.99,waste:22.31,sample:4.8,total:3745.10}
+];
+function invoiceColumn(i,size,planRate,keepFee=false){
+ const bill=invoices[i],plan=planRate!==undefined;
+ const parts=[plan?planRate:bill.service,0,plan?(i?218.62:40.85):bill.guard,plan&&!keepFee?0:bill.waste,0];
+ const rate=round(sum(parts)),month=round(sum(parts.map(v=>round(v*size))));
+ return {parts,rate,month,year:round(month*12),byLine:true};
+}
+function calculate(x){
+ const calc=x.base==='calc',direct=x.method==='direct';
+ if(!['limit','direct'].includes(x.method)||!['calc','input'].includes(x.base))throw Error('Неизвестный метод расчёта.');
+ const keys=[...objects,...(calc?['mark','growth','repair','delta','wash']:['rate']),...(direct?['mm','ss']:['clean','share'])];
+ if(keys.some(k=>!Number.isFinite(x[k])||(k!=='delta'&&x[k]<0))||(!direct&&x.share>100))throw Error('Проверьте значения в полях расчёта.');
+ const items=costs.map(([i,o,u,k])=>{
+  const repair=i>=50&&i<=53;
+  if([26,56,60].includes(i))k/=1.15;
+  if(i===59) k=(161491.50*2+x.wash)/12/1.22;
+  if([26,56,59,60].includes(i))k*=1+x.growth/100;
+  const amount=calc?(repair?null:k*(1+x.mark/100)*1.22/20150.70):null;
+  return {i,o,u,amount};
+ });
+ const hasSplit=calc;
+ const adjustment=calc?x.delta/20150.70:0;
+ const rest=sum(items.map(it=>it.amount||0))+adjustment;
+ const g=calc?round(rest+x.repair):round(x.rate);
+ const w=direct?0:x.share/100, pool=1103.9+w*128.2;
+ let B=x.clean;
+ const m=direct?round(x.mm):round(g+B/pool), r=direct?round(x.ss):round(g+w*B/pool);
+ if(direct) B=(m-g)*1103.9+(r-g)*128.2;
+ if(g<0||m<g||r<g||calc&&rest<0)throw Error('Ставки места и кладовой должны включать всю общую часть. Проверьте сумму корректировок.');
+ const rates=[g,m,r],annual=a=>round(sum(a.map((v,i)=>v*areas[i]*12)));
+ function forObject(i){
+  function column(a,scenario){
+   const old=x.extra!=='none',prop=scenario&&x.extra==='new';
+   const parts=[a[0],round(a[i]-a[0]),!old?0:prop?(i?218.62:40.85):src(i,'o'),old&&!prop?src(i,'m'):0,old&&!prop?src(i,'u'):0];
+   const rate=round(sum(parts)),month=round(rate*x[objects[i]]);
+   return {parts,rate,month,year:round(month*12)};
+  }
+  return [column(oss,false),column(uk,false),column(rates,true)];
+ }
+ const all=objects.map((_,i)=>forObject(i)),idx=objects.indexOf(x.obj),which=x.compare==='uk'?1:0;
+ const actual=x.compare==='actual';
+ if(actual){
+  all.forEach((cols,i)=>{
+   cols[2]=invoiceColumn(i,x[objects[i]],rates[i],x.keepFee);
+   cols.push(invoiceColumn(i,x[objects[i]]));
+  });
+ }
+ const [a,b,c]=all[idx],base=all[idx][actual?3:which],dest=x.compare==='revision'?1:2,end=all[idx][dest];
+ const annualRates=[oss,uk,rates].map(annual);
+ const byGroup=groups.map(([name,ids])=>{
+  const rows=items.filter(row=>ids.includes(row.i));
+  return {name,rows,o:round(sum(rows.map(it=>it.o))),u:round(sum(rows.map(it=>it.u))),amount:!hasSplit?null:calc&&ids.includes(52)?x.repair:sum(rows.map(it=>it.amount))};
+ });
+ return {a,b,c,base,idx,actual,which:actual?3:which,rates,all,annual:annualRates,dest,end,B,w,pool,byGroup,hasSplit,adjustment,rest,annualSaving:actual?null:round(annualRates[which]-annualRates[dest])};
+}
+
+// Одинаковое распределение округлений между пятью видами расходов на обеих диаграммах.
+function amounts(col,size){
+ if(col.byLine)return col.parts.map(p=>round(p*size));
+ let t=0;
+ return col.parts.map(v=>{const prev=round(t*size);t+=v;return round(round(t*size)-prev)});
+}
+// Дерево Сэнки. Смета ОСС использует именно опубликованные категории.
+// Для предложений не подставляем разбивку ОСС в неизвестные статьи.
+function composition(x,r,source,prior=false){
+ let col=prior?r.base:{bill:r.base,oss:r.a,uk:r.b,plan:r.c}[source];
+ if(r.actual&&!['bill','plan'].includes(source))throw Error('Для квитанций доступны начисления и предложение.');
+ // Квитанция не содержит расценок отдельных работ. По запросу показываем
+ // отдельную схему только содержания по смете ОСС, без подмены начислений.
+ const workView=r.actual&&x.workDetail===true&&!prior;
+ const reference=workView&&source==='bill';
+ if(reference){
+  const [common,clean]=r.a.parts,rate=round(common+clean);
+  col={parts:[common,clean,0,0,0],rate,month:round(rate*x[x.obj])};
+ }
+ const original=reference||source==='oss';
+ const calc=source==='plan'&&x.base==='calc';
+ const opaque=source==='plan'&&(!r.hasSplit||r.adjustment<0);
+ const perMonth=x.unit==='month', size=x[objects[r.idx]];
+ const node=(name,raw,children=[],code='',ref='')=>({name,raw,children:children.filter(d=>d.raw>0),code,ref});
+ const series=(name,rows,code='')=>node(name,sum(rows.map(d=>d.raw)),rows,code);
+ let work=[];
+ if(r.actual&&!workView){
+  const n=col.parts[0],subtotal=source==='bill'||prior?'По квитанции':'По предложению';
+  work.push(series(subtotal,[node('Содержание и текущий ремонт',n)]));
+ }else if(original){
+  for(const [id,name,code] of sections){
+   if(code!=='c')continue;
+   work.push(series(name,lines.filter(v=>v[0]===id&&v[r.idx?3:2]>0).map(v=>
+    node(v[1].replace(' (только м/м)','').replace(' (не работает)',''),v[r.idx?3:2]))));
+  }
+ }else{
+  if(opaque){
+   const common=workView?r.rates[0]:col.parts[0];
+   work.push(node('Общие работы',common,[node('Ставка без детализации',common)]));
+  }else{
+   const groupNames=['Управление домом','Техобслуживание и аварийная служба','Сети и вентиляция','Кондиционирование, ИТП и насосы','Противопожарная защита','Домофон, видео и доступ','Диспетчеризация','Лифты','Текущий ремонт','Уборка общих помещений','Дератизация и мойка остекления','Территория, свет и снег'];
+   r.byGroup.forEach((g,i)=>{
+    const rows=calc&&g.rows.some(it=>it.i===52)?
+     [node('Единый бюджет ремонта',prior?(r.which?g.u:g.o):x.repair,[],'','50–53')]:
+     g.rows.map(it=>node(labels[it.i],prior?(r.which?it.u:it.o):calc?it.amount:it.u,[],'',String(it.i)));
+    work.push(series(groupNames[i],rows));
+   });
+   if(!prior&&calc&&r.adjustment>0)work.push(series('Прочие расходы',[node('Корректировка по дому',r.adjustment)]));
+  }
+  const parking=workView?round(col.parts[0]-r.rates[0]):col.parts[1];
+  if(parking>0)work.push(series('Паркинг',[node('Механизированная уборка',parking,[],'','57')]));
+ }
+ const cats=[node('Содержание и текущий ремонт',col.parts[0]+col.parts[1],work,'c')];
+ const proposed=!prior&&source==='plan'&&(r.actual||x.extra==='new');
+ for(const [i,id,code,name,section] of [[2,'so','o','Охрана','Посты охраны'],[3,'sm','m','Строительный мусор','Вывоз строительного мусора'],[4,'su','u','Умный дом','Интеграция и сервис']]){
+  if(!col.parts[i])continue;
+  if(r.actual){
+   const label=i===2?'Охрана':'Вывоз строительного мусора';
+   cats.push(node(name,col.parts[i],[series(i===2?'Охрана':'Целевой сбор',[node(label,col.parts[i])])],code));
+   continue;
+  }
+  const rows=lines.filter(v=>v[0]===id&&v[r.idx?3:2]>0).map(v=>node(v[1].replace(' (не работает)',''),proposed&&i===2?col.parts[2]:v[r.idx?3:2]));
+  cats.push(node(name,col.parts[i],[series(section,rows)],code));
+ }
+ const root=node('Итого',col.rate,cats,'all');
+ // Распределяем остатки в целых копейках, сохраняя точную сумму родителя.
+ const charge=amounts(col,perMonth?size:1);
+ const splitService=workView&&!reference;
+ // В ЕПД уборка входит в содержание. Выделяем её внутри уже округлённой суммы.
+ const cleaningRate=splitService?round(col.parts[0]-r.rates[0]):0;
+ function spread(item,cents,rateCents){
+  item.value=cents/100;item.rate=rateCents/100;
+  const list=item.children;if(!list.length)return;
+  function split(budget,partsByType){
+   if(item===root){
+    const slots={c:partsByType[0]+partsByType[1],o:partsByType[2],m:partsByType[3],u:partsByType[4]};
+    return list.map(d=>Math.round(slots[d.code]*100));
+   }
+   const parking=list.findIndex(n=>n.children.some(d=>d.ref==='57'));
+   const reserve=parking<0?0:splitService
+     ?Math.min(budget,Math.round(cleaningRate*(partsByType===charge&&perMonth?size:1)*100))
+     :Math.round(partsByType[1]*100);
+   const total=sum(list.map((d,i)=>i===parking?0:d.raw));
+   const parts=list.map((d,i)=>({i,ideal:i===parking?reserve:total?(budget-reserve)*d.raw/total:0}));
+   const out=parts.map(d=>Math.floor(d.ideal));
+   const tail=budget-sum(out);
+   parts.sort((a,b)=>(b.ideal-out[b.i])-(a.ideal-out[a.i])||a.i-b.i);
+   for(let j=0;j<tail;j++)out[parts[j].i]++;
+   return out;
+  }
+  const visible=split(cents,charge),rates=split(rateCents,col.parts);
+  list.forEach((d,i)=>{if(!d.code)d.code=item.code;spread(d,visible[i],rates[i])});
+  item.children=list.filter(v=>v.value>0);
+ }
+ spread(root,Math.round((perMonth?col.month:col.rate)*100),Math.round(col.rate*100));
+ // Обе цены распределены по тем же статьям и единицам. Нулевые строки выводятся без потока.
+ const removed=[];
+ if(source==='plan'&&!prior){
+  const before=composition(x,r,source,true).root;
+  const leaves=t=>t.children.flatMap(cat=>cat.children.flatMap(g=>g.children));
+  const key=n=>n.ref||n.code+'|'+n.name;
+  const refs=new Map(leaves(before).map(n=>[key(n),n]));
+  if(workView){
+   const service=t=>t.children.find(n=>n.code==='c');
+   root.serviceDelta=round((service(root)?.value||0)-(service(before)?.value||0));
+   for(const [key,n] of refs)if(n.code==='c')refs.delete(key);
+  }
+  for(const n of leaves(root)){
+   if(workView&&n.code==='c'){n.previous=null;n.delta=null;continue}
+   n.previous=refs.get(key(n))?.value||0;
+   n.delta=round(n.value-n.previous);
+   refs.delete(key(n));
+  }
+  for(const n of refs.values())removed.push({...n,previous:n.value,value:0,rate:0,delta:-n.value});
+  root.previous=before.value;root.delta=round(root.value-before.value);
+ }
+ return {root,original,opaque,proposed,size,removed,workView,reference,month:col.month};
+}
+return {invoices,amounts,composition,objects,areas,defaults,oss,uk,modes,setup,calculate,round,sum,sections,lines,costs,groups,labels};
+})();
 </script>
-</body></html>
+<script>
+'use strict';
+const M=Tariff, $=s=>document.getElementById(s);
+const formatters=new Map();
+function fmt(x,n=2){
+ if(!formatters.has(n))formatters.set(n,new Intl.NumberFormat('ru-RU',{minimumFractionDigits:n,maximumFractionDigits:n}));
+ return formatters.get(n).format(x);
+}
+const rub=n=>fmt(n)+' ₽', signed=x=>(x<0?'−':x>0?'+':'')+fmt(Math.abs(x)), cls=x=>x>0?'negative':x<0?'positive':'';
+const text=(id,s)=>$(id).textContent=s,show=(id,yes)=>$(id).hidden=!yes;
+const names=['Квартира','Машино-место','Кладовая'], titles=['Общие работы','Уборка паркинга','Охрана','Строительный сбор','Умный дом'];
+const notes={target:'Наше предложение от 27.10.2026 и расчёт УК от 14.12.2026 требуют согласования.'};
+const fields=[];
+let state={...M.defaults,...M.setup()}, map='cost',opened=new Set(),fromKP=false,expand='auto';
+const valid=(v,a)=>a.includes(v);
+const originLink=$('origin').getAttribute('href');
+const isActual=()=>state.compare==='actual';
+const invoice=()=>M.invoices[M.objects.indexOf(state.obj)];
+const invoiceLabel=()=>invoice().period;
+const refName=()=>isActual()?invoiceLabel():state.compare==='uk'?'Расчёт УК':'Смета ОСС';
+function select(seg,key,value){
+ $(seg).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[key]===value)));
+}
+$('payrows').innerHTML=names.map((n,i)=>'<tr><td>'+n+'</td><td><input aria-label="'+n+', площадь" id="'+M.objects[i]+'" class="areaInput" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" aria-describedby="'+M.objects[i]+'Error"><span class="areaError" id="'+M.objects[i]+'Error"></span></td><td></td><td></td><td></td><td></td></tr>').join('');
+// Одинаковая проверка на обеих формах, включая вставку из квитанции.
+function parseArea(value){
+ const str=String(value).trim().replace(',','.');
+ if(!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(str))return NaN;
+ const n=Number(str);
+ return n>=0&&n<=100000?n:NaN;
+}
+let feedbackTimer;
+function notify(msg){
+ clearTimeout(feedbackTimer);text('feedback',msg);
+ feedbackTimer=setTimeout(()=>text('feedback',''),2500);
+}
+function restore(){
+ const raw=location.hash.slice(1);
+ const h=new URLSearchParams(raw==='park'||raw==='flat'?'obj='+raw+'&source=oss':raw||document.documentElement.dataset.saved||'');
+ const mode=h.get('mode')==='custom'?'target':h.get('mode');
+ // Старые ссылки с неподдерживаемым набором параметров открывают исходную смету.
+ if(mode&&!['target','oss','uk'].includes(mode)){
+  state.obj=M.objects.includes(h.get('obj'))?h.get('obj'):'flat';state.extra='new';source='oss';return;
+ }
+ if(!h.has('obj')&&!h.has('mode')&&!h.has('extra'))state.obj='flat';
+ if(!h.has('extra')&&!h.has('mode'))state.extra='new';
+ if(h.get('view')==='change')view='change';
+ source=valid(h.get('source'),['oss','uk','plan'])?h.get('source'):(h.has('mode')||h.has('compare')?'plan':'oss');if(Object.hasOwn(M.modes,mode))Object.assign(state,M.setup(mode));
+ if(M.objects.includes(h.get('obj')))state.obj=h.get('obj');
+ if(valid(h.get('compare'),['uk','revision']))state.compare=h.get('compare');
+ const reference=mode==='uk'||mode==='oss';
+ if(reference){source=mode;state.compare=mode==='uk'?'revision':'oss';if(mode==='oss')view='tree'}
+ if(h.get('unit')==='month')state.unit='month';
+ if(valid(h.get('expand'),['yes','no']))expand=h.get('expand');
+ if(h.get('map')==='source')map='source';
+ if(state.compare==='revision'&&source==='plan'&&view==='tree')source='uk';
+ for(const id of ['extra',...M.objects,...fields]){
+  if(!h.has(id)||(reference&&fields.includes(id)))continue;
+  const input=$(id),s=h.get(id);
+  if(M.objects.includes(id)){
+   const n=parseArea(s);if(Number.isFinite(n))state[id]=n;
+   continue;
+  }
+  if(id==='extra'&&!valid(s,['none','old','new']))continue;
+  if(input.tagName==='SELECT'&&![...input.options].some(o=>o.value===s))continue;
+  if(input.type==='number'&&(!s.trim()||!Number.isFinite(+s)))continue;
+  const v=typeof state[id]==='number'?Number(s):s;
+  state[id]=v;
+ }
+ if(!h.has('store'))state.store=4.8;
+ if(h.get('compare')==='actual'&&!reference){
+  state.compare='actual';state.keepFee=h.get('keepFee')==='1';
+  state.workDetail=h.get('detail')==='work';
+  source=h.get('source')==='plan'?'plan':'bill';
+  view=h.get('view')==='tree'?'tree':'change';
+  state.unit=h.get('unit')==='rate'?'rate':'month';
+ }
+}
+function sync(){
+ for(const id of ['extra',...M.objects,...fields])$(id).value=Number.isNaN(state[id])?'':String(state[id]);
+ $('size').value=$(state.obj).value;
+ $('include').checked=state.extra!=='none';$('revise').checked=state.extra!=='old';
+ $('keepFee').checked=!!state.keepFee;
+}
+function updateHash(){
+ const q=new URLSearchParams();
+ for(const key of ['obj','mode','extra','compare','unit',...M.objects,...fields]){
+  if(!Number.isNaN(state[key])&&state[key]!==M.setup(state.mode)[key])q.set(key,state[key]);
+ }
+ q.set('view',view);q.set('source',source);q.set('mode',state.mode);q.set('map',map);q.set('expand',expand);
+ if(isActual()&&state.keepFee)q.set('keepFee','1');
+ if(isActual()&&state.workDetail)q.set('detail','work');
+ try{history.replaceState(null,'','#'+q)}catch{}
+ return q;
+}
+const planLabel=()=>M.modes[state.mode];
+const destLabel=()=>state.compare==='revision'?'Расчёт УК':planLabel();
+const diffCaption=()=>refName()+' → '+destLabel();
+function skyline(){
+ const path=(p,c='none',s='#25362a',w=1)=>'<path d="'+p+'" stroke="'+s+'" fill="'+c+'" stroke-width="'+w+'"/>';
+ function block(x,y,a,b,h,n){
+  const k=.48,A='M'+x+' '+y,face=A+'l'+a+' '+(-a*k)+'v'+h+'l'+(-a)+' '+(a*k)+'Z';
+  let o=path(face,'#d7f976')+path(A+'l'+(-b)+' '+(-b*k)+'v'+h+'l'+b+' '+(b*k)+'Z','#344733')+
+   path(A+'l'+(-b)+' '+(-b*k)+'l'+a+' '+(-a*k)+'l'+b+' '+(b*k)+'Z','#e7ffad');
+  let right='',left='';
+  for(let j=1;j<=n-1;j++){
+   const Y=y+h*j/n;
+   right+='M'+x+' '+Y+'l'+a+' '+(-a*k);
+   left+='M'+x+' '+Y+'l'+(-b)+' '+(-b*k);
+  }
+  for(let z=4;z<a-1;z+=7)right+='M'+(x+z)+' '+(y-k*z)+'v'+h;
+  for(let z=4;z<b-1;z+=6)left+='M'+(x-z)+' '+(y-k*z)+'v'+h;
+  return o+path(right,'none','#334e2e',.77)+path(left,'none','#d2fa78',.6);
+ }
+ return '<svg class="skyline" aria-hidden="true" viewBox="0 0 300 236" preserveAspectRatio="xMaxYMax meet">'+
+  path('M7 221L243 108M45 231L295 111M17 182L262 64M110 27V235M201 6V232M47 85L287 200M70 18L298 127','none','#739446',.65)+
+  block(236,120,59,43,157,15)+block(164,52,59,42,225,22)+block(107,127,45,43,143,14)+block(209,165,73,53,123,12)+block(60,211,38,28,69,7)+
+  '</svg>';
+}
+const buildings=skyline();
+function ticket(r){
+ const before=r.base,after=r.end,save=M.round(before.month-after.month),pct=before.month?100*Math.abs(save)/before.month:0;
+ const cards=r.actual?[['Квитанция · '+invoiceLabel().toLowerCase(),r.base],[planLabel(),r.end]]:[['Смета ОСС',r.a],['Расчёт УК',r.b],[planLabel(),r.c]];
+ const max=Math.max(0.01,...cards.map(z=>z[1].month));
+ const title=!state[state.obj]?'Укажите площадь':save===0?'Без изменения платы':save>0?'Возможная экономия в месяц':'Возможный рост в месяц';
+ const amount=fmt(Math.abs(save)).split(',');
+ const string='<div class="profit">'+buildings+'<div class="profitText"><div class="profitTitle">'+title+'</div><div class="figure">'+amount[0]+'<small>,'+amount[1]+' ₽</small></div><div class="metric">'+(save?'<strong>'+(save>0?'↘':'↗')+' '+fmt(pct,1)+'%</strong>':'')+'<span>'+rub(Math.abs(M.round(before.rate-after.rate)))+' за м²</span></div></div></div>';
+ $('summary').innerHTML=string+'<div class="pager">'+cards.map(([label,col])=>'<div class="billrow '+(col===after?'selected':'')+'"><div class="btitle">'+label+'</div><div class="barCompare"><i style="width:'+100*col.month/max+'%"></i></div><div class="cost">'+rub(col.month)+'</div><div class="per">'+fmt(col.rate)+' ₽/м²</div></div>').join('')+(!r.actual?'<div class="comparisonPair">'+diffCaption()+'</div>':'')+'</div>';
+ $('summary').classList.toggle('huge',amount[0].length>=7);
+}
+function billSummary(r){
+ const x=state,inv=invoice(),size=x[x.obj];
+ const fee=inv.waste>0,match=inv.sample===size;
+ const period=invoiceLabel();
+ text('billPeriod',period+' · '+names[r.idx].toLowerCase()+' · '+(match?'площадь из квитанции':'расчёт на вашу площадь'));
+ show('feeOption',fee);
+ text('feeInfo',fee?(x.keepFee?'Сбор сохраняется в обоих вариантах.':'Отмена сбора требует отдельного решения.')+' '+rub(r.base.parts[3])+'/м² · '+rub(M.round(inv.waste*size))+' в месяц.':'В обеих квитанциях за машино-места сбора за строймусор нет.');
+ const desc=match?'Всего начислено за месяц '+rub(inv.total)+'. Из них сравниваем '+rub(r.base.month)+'.':'Расчёт по ставкам квитанции на '+fmt(size)+' м².';
+ $('message').innerHTML='<div id="billHelp"><b>'+desc+'</b> Коммунальные услуги и ТКО исключены. «Умный дом» отдельной строкой не начислен.'+
+  (x.obj==='store'&&r.c.parts[0]===r.rates[0]?' В предложении кладовая не участвует в оплате уборки паркинга. Это допущение.':'')+
+  (x.mode==='custom'?' Сравнение с предложением.':' Предлагаемые ставки пока не утверждены.')+'</div>';
+}
+function summary(r){
+ const x=state;
+ $('summary').classList.toggle('actual',r.actual);
+ if(r.actual)billSummary(r);else{
+ const addon=(p)=>fmt(M.round(p.rate-p.parts[0]-p.parts[1]))+' ₽/м²';
+ const extra=x.extra==='none'?'Только содержание и текущий ремонт.':x.extra==='old'?'Доплаты одинаковы во всех вариантах · '+addon(r.a)+'.':'Доплаты по ОСС и в расчёте УК · '+addon(r.a)+'. В предложении только охрана · '+addon(r.c)+'.';
+ text('inclLabel',x.obj==='flat'?'Включить охрану, вывоз строительного мусора и «Умный дом»':'Включить охрану и «Умный дом»');
+ $('message').innerHTML='<b>'+extra+'</b> '+notes[x.mode]+(x.obj==='store'?' Доля кладовых в уборке требует обоснования. Нулевая доля — допущение.':'')+
+ (fromKP?' Бюджет перенесён из сравнения КП. Сверьте состав цены и налоги.':'');
+ }
+ ticket(r);
+}
+
+// Для всех четырёх колонок действует единый масштаб. Отдельная сетка для
+// подписей не увеличивает тонкие потоки и не даёт тексту перекрываться.
+let view='tree',source='oss',pinned='',pinKey='',wideTree=false;
+const branches=new Map();
+const compactMedia=matchMedia('(max-width:1040px)');
+function switchTree(){
+ $('tree').classList.toggle('wideTree',wideTree);
+ $('mobileScheme').setAttribute('aria-pressed',String(wideTree));
+ text('mobileScheme',wideTree?'Список':'Схема');
+}
+$('mobileScheme').onclick=()=>{wideTree=!wideTree;switchTree()};
+
+function compositionView(r){
+ const monthly=state.unit==='month',unit=monthly?'₽/мес.':'₽/м²',label=source==='bill'?'Квитанция · '+invoiceLabel():source==='oss'?'Смета ОСС':source==='uk'?'Расчёт УК':M.modes[state.mode];
+ const {root,original,opaque,proposed,size,removed,workView,reference,month}=M.composition(state,r,source);
+ const brief=r.actual&&!workView;
+ const serviceChange=workView&&source==='plan'?'Содержание и ремонт в целом '+signed(root.serviceDelta)+' '+unit:'';
+ const billedService=M.amounts(r.base,monthly?size:1)[0];
+ const note=reference?'В квитанции за содержание '+fmt(billedService)+' '+unit+' ('+signed(M.round(billedService-root.value))+' к смете).':serviceChange;
+ const breakdownNote=reference?'В квитанции нет разбивки по работам. Схема показывает только содержание по смете ОСС, без охраны и сборов.':
+  serviceChange+'. Прочерк означает, что в квитанции нет цены отдельной работы. Разницу считаем за всю строку содержания.';
+  const palette={c:'#2365df',o:'#ed7041',m:'#7952bd',u:'#9a8320',all:'#17241e'};
+ const captions={c:'Содержание и текущий ремонт',o:'Охрана',m:'Строительный мусор',u:'Умный дом'};
+ const paint=(v)=>fmt(v);
+ text('charttitle',(reference?'Содержание по смете ОСС':label)+' · '+paint(root.value)+' '+unit);
+ text('scope',names[r.idx]+' · '+fmt(size)+' м² · '+(workView?(reference?note:note+' · Прочерк — нет разбивки в квитанции'):r.actual?'Начисления и предложение по одним и тем же статьям':state.extra==='none'?'Только содержание и текущий ремонт':proposed?'С предложенными доплатами':'С доплатами по ОСС'));
+ const mount=$('tree');
+ const branchScope=[state.obj,r.actual,source,brief].join('/');
+ const semantic=n=>branchScope+'|'+n.path.map(id=>byId.get(id).name).join('|');
+ const lastScroll=mount.querySelector('.treeScroll');
+ const lastPos=lastScroll?[lastScroll.scrollLeft,lastScroll.scrollTop]:[0,0];
+ switchTree();
+ show('mobileScheme',!!root.value);
+ if(!root.value&&(!root.previous||!removed.length)){mount.innerHTML='<p class="hint">Для отображения потоков нужна сумма больше нуля. Проверьте площадь и ставку.</p>';$('key').innerHTML='';text('basis','');return}
+ const plan=source==='plan', W=plan?1410:1280,nw=11,X=[7,213,464,766],cols=[[root],[],[],[]],byId=new Map(),edges=[];
+ function visit(n,level,id,path){
+  n.id=id;n.path=[...path,id];n.level=level;byId.set(id,n);
+  if(level)cols[level].push(n);
+  n.children.forEach((v,i)=>visit(v,level+1,id+'-'+i,n.path));
+ }
+ visit(root,0,'t',[]);
+ pinned=pinKey?[...byId.values()].find(n=>semantic(n)===pinKey)?.id||'':'';
+ if(!pinned)pinKey='';
+ const count=cols[3].length,top=48;
+ // Масштаб одинаков для всех потоков. Подпись стоит по центру узла даже у мелких статей.
+ const scale=Math.min(560,Math.max(230,count*13.4))/(root.value||1);
+ const textAt=(x,y,v,cls='',anchor='start',fill='')=>'<text x="'+x+'" y="'+y+'" class="'+cls+'" text-anchor="'+anchor+'"'+(fill?' fill="'+fill+'"':'')+'>'+v+'</text>';
+ const rect=(x,y,w,h,fill,rad=1)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rad+'" fill="'+fill+'"/>';
+ const heights=cols.map((list,col)=>{
+  const min=[0,47,42,plan?23:21][col],gap=[0,21,13,5][col];
+  let bottom=0,center=0;
+  list.forEach((n,i)=>{
+   n.x=X[col];n.h=n.value*scale;
+   n.y=i?Math.max(bottom+gap,center+min-n.h/2):0;
+   bottom=n.y+n.h;center=n.y+n.h/2;
+  });
+  return bottom;
+ });
+ const usable=Math.max(280,...heights), H=usable+top+23,fullH=H+(removed.length?39+removed.length*22:0)+(plan?48:0);
+ cols.forEach((list,col)=>list.forEach(n=>{
+  n.y+=top+(usable-heights[col])/2;
+  n.labelY=n.y+n.h/2;
+ }));
+ const dColor=d=>d<0?'#006649':d>0?'#b24016':'#60737c';
+ const deltaText=d=>d===null?'—':d?signed(d):'0,00';
+ const deltaCell=(n,y)=>textAt(W-7,y,deltaText(n.delta),'treeDelta','end',dColor(n.delta));
+ const headings=brief?['01   СУММА','02   ВИД ПЛАТЫ','03   СТАВКА ЗА М²','04   СТРОКА ПЛАТЕЖА']:['01   СУММА','02   ВИД ПЛАТЫ','03   РАЗДЕЛ','04   РАБОТА ИЛИ УСЛУГА'];
+ let svg=headings.map((s,i)=>textAt(X[i]+1,19,s,'treeHead')).join('')+textAt(1209,19,unit,'treeHead','end')+textAt(1275,19,'ДОЛЯ','treeHead','end')+(plan?textAt(W-7,19,'ИЗМЕНЕНИЕ','treeHead','end'):'')+rect(7,31,W-12,1,'#e1e9ed');
+ for(const n of byId.values()){
+  let offset=n.y;
+  for(const child of n.children){
+   const a=n.x+nw,b=child.x,c=(a+b)/2,y=offset,Y=child.y,h=child.h;
+   svg+='<path data-n="'+child.id+'" class="stream" d="M'+a+' '+y+' C'+c+' '+y+' '+c+' '+Y+' '+b+' '+Y+' v'+h+' C'+c+' '+(Y+h)+' '+c+' '+(y+h)+' '+a+' '+(y+h)+' Z" fill="'+palette[child.code]+'"/>';
+   offset+=h;
+  }
+ }
+ const pct=n=>!root.value?'0,0%':n.value/root.value<.0005?'<0,1%':fmt(100*n.value/root.value,1)+'%';
+ function shortName(n){
+  const names={'Техэтажи, кровля, водосток, вентканалы, осмотры':'Техэтажи, кровля, водосток и вентканалы','ЦО/ХГВС сезонные работы, дератизация':'ЦО и ХГВС, дератизация','Техобслуживание и аварийная служба':'ТО и аварийная служба','Кондиционирование, ИТП и насосы':'Климат, ИТП и насосы','Дератизация и мойка остекления':'Дератизация и остекление','Интеграция (целевой сбор, 60 мес.)':'Интеграция на 60 месяцев','Уборка подъездов, лифтов, окон (8 строк)':'Уборка подъездов, лифтов и окон'};
+  return names[n.name]||n.name;
+ }
+ for(const n of byId.values()){
+  const x=n.x+nw+9,y=n.labelY,color=palette[n.code],leaf=n.level===3;
+  const desc=n.path.map(id=>byId.get(id).name).join(' → ')+' · '+fmt(n.value)+' '+unit+' · '+pct(n)+(plan&&leaf&&n.delta===null?' · Разница по работе неизвестна':plan&&leaf?' · '+refName()+' '+fmt(n.previous)+' · изменение '+deltaText(n.delta):'');
+  svg+='<g class="treeNode" data-n="'+n.id+'" tabindex="'+(n.id===(pinned||'t')?0:-1)+'" role="button" aria-label="'+desc+'" aria-pressed="false">';
+  svg+=rect(n.x,n.y,nw,Math.max(.7,n.h),n.level===0?'#19374b':color,1.9);
+  if(leaf){
+   svg+=rect(n.x+nw,y-9.5,W-3-n.x-nw,19,'transparent');
+   const label=shortName(n);
+   svg+=textAt(x,y+5,label,'leaf'+(label.length>36?' smallLeaf':''));
+   svg+=textAt(1209,y+5,fmt(n.value),'leafVal','end')+textAt(1275,y+5,pct(n).replace('<','&lt;'),'percent','end')+(plan?deltaCell(n,y+5):'');
+  }else if(n.level===0){
+   svg+=textAt(x,y-17,monthly?'Платёж за месяц':'Ставка за 1 м²','treeLabel');
+   svg+=textAt(x,y+9,fmt(n.value)+' ₽','treeTotal');
+   svg+=textAt(x,y+30,monthly?fmt(n.rate)+' ₽/м²':rub(month)+' за месяц','treeSub');
+  }else{
+   const nm=brief&&n.level===2?rub(n.rate)+'/м²':n.level===1&&n.code==='c'?'Содержание и ремонт':shortName(n);
+   svg+=textAt(x,y-3,nm,'treeLabel'+(nm.length>25?' tightened':''));
+   svg+=textAt(x,y+14,brief&&n.level===2?fmt(size)+' м²':fmt(n.value)+' · '+pct(n),'treeSub');
+   if(serviceChange&&n.level===1&&n.code==='c'&&n.h>=72){
+    svg+=textAt(x,y+31,'Итого '+deltaText(root.serviceDelta),'treeDelta','start',dColor(root.serviceDelta));
+   }
+  }
+  svg+='</g>';
+ }
+ const from=refName()+(r.actual?'':r.which?' от 14.12':' от 28.01');
+ const headline=plan?from+' · '+fmt(root.previous)+' → '+planLabel()+' · '+fmt(root.value)+' '+unit+'   /   Изменение '+deltaText(root.delta)+' '+unit:'';
+ if(plan){
+  if(removed.length){
+   svg+=rect(7,H,W-12,1,'#dbe6e7')+textAt(7,H+24,'Без отдельной платы в предложении','treeLabel')+
+    textAt(7,H+49,'Строки учтены в разнице, но не образуют поток.','treeSub')+
+    textAt(7,H+72,removed.some(n=>['29','33','36','40'].includes(n.ref))?'В расчёте УК часть материалов включена в текущий ремонт.':'','treeSub');
+   removed.forEach((n,i)=>{
+    const y=H+24+22*i;
+    svg+='<g class="zeroLine"><title>'+from+' · '+fmt(n.previous)+' '+unit+' → 0,00 '+unit+'</title>'+
+     textAt(X[3]+nw+9,y,shortName(n),'zeroName')+textAt(1209,y,'0,00','leafVal','end')+
+     textAt(1275,y,'0,0%','percent','end')+deltaCell(n,y)+'</g>';
+   });
+  }
+  svg+=rect(7,fullH-45,W-12,43,'#edf5f4',5)+textAt(20,fullH-18,from+' · '+fmt(root.previous)+' '+unit+'   →   '+planLabel(),'treeLabel')+
+   textAt(1209,fullH-18,fmt(root.value),'leafVal','end')+textAt(1275,fullH-18,root.value?'100%':'0%','percent','end')+
+   textAt(W-7,fullH-18,deltaText(root.delta),'deltaTotal','end',dColor(root.delta));
+ }
+ // На узком экране каждая полоса — доля от итога. Ветви хранятся по именам,
+ // поэтому при смене единиц и площади раскрытие не переходит к соседней работе.
+ const miniDelta=n=>!plan||n.delta==null?'':'<small class="costDelta" style="color:'+dColor(n.delta)+'">'+(n.delta?'Изм. '+deltaText(n.delta):'Без изменений')+'</small>';
+ const meter=n=>!n.value?'':'<span class="miniTrack" aria-hidden="true"><i style="width:'+Math.min(100,n.value/root.value*100)+'%"></i></span>';
+ function mobileLine(n,kind='treeLine',name=n.name,subtitle=''){
+  const group=kind==='summary';
+  const tag=group?'summary':'div';
+  return '<'+tag+' class="'+kind+'"><span class="mText"><span>'+name+'</span>'+meter(n)+(subtitle?'<small>'+subtitle+'</small>':'')+'</span>'+
+   '<b>'+fmt(n.value)+'<span class="sharePct">'+(n.value?pct(n).replace('<','&lt;'):'0,0%')+'</span>'+miniDelta(n)+'</b></'+tag+'>';
+ }
+ const branchKeys=[];
+ function mobileBranch(n,body,category=false){
+  const key=semantic(n),open=branches.get(key)??category;
+  const idx=branchKeys.push(key)-1;
+  return '<details data-branch="'+idx+'"'+(category?' class="category" style="--cat:'+palette[n.code]+'"':'')+(open?' open':'')+'>'+
+   mobileLine(n,'summary')+'<div class="branchBody">'+body+'</div></details>';
+ }
+ const mini=root.children.map(cat=>{
+  if(brief){
+   const leaf=cat.children[0].children[0];
+   return '<div class="category" style="--cat:'+palette[cat.code]+'">'+mobileLine(leaf,'single',cat.name,fmt(cat.rate)+' ₽/м² × '+fmt(size)+' м²')+'</div>';
+  }
+  return mobileBranch(cat,cat.children.map(g=>mobileBranch(g,g.children.map(n=>mobileLine(n,'treeLine',n.name,n.ref?'Строка УК '+n.ref:'')).join(''))).join(''),true);
+ }).join('');
+ const shares='<div class="shareStrip" aria-hidden="true">'+root.children.map(n=>'<i style="background:'+palette[n.code]+';flex:'+n.value+'"></i>').join('')+'</div>';
+ const gone=removed.length?'<details class="category noCharge" data-branch="removed"'+(branches.get(branchScope+'|removed')?' open':'')+'><summary><span>Без отдельной платы</span><b>'+removed.length+'</b></summary><div class="branchBody">'+removed.map(n=>mobileLine(n)).join('')+'</div></details>':'';
+ mount.innerHTML='<div class="treeHint" id="trace"></div><p class="mobileNote">Перемещайте схему в окне. Коснитесь линии для подсветки.</p><div class="treeScroll"><svg aria-label="Состав тарифа по четырём уровням" viewBox="0 0 '+W+' '+fullH+'">'+svg+'</svg></div>'+
+  '<div class="compactTree"><p class="tinyLegend">'+unit+' · Доля от всей суммы'+(brief?'':'. Нажмите на раздел, чтобы раскрыть работы.')+'</p>'+shares+mini+gone+(plan?'<p class="tinyLegend">'+headline+'</p>':'')+'</div>';
+ const scroller=mount.querySelector('.treeScroll');
+ if(wideTree){scroller.scrollLeft=lastPos[0];scroller.scrollTop=lastPos[1]}
+ for(const item of mount.querySelectorAll('details[data-branch]')){
+  const key=branchKeys[item.dataset.branch]||branchScope+'|removed';
+  item.ontoggle=()=>{if(item.isConnected)branches.set(key,item.open)};
+ }
+ const targets=[...mount.querySelectorAll('[data-n]')],trace=$('trace');
+ function highlight(id){
+  const n=byId.get(id);
+  for(const el of targets){
+   const z=byId.get(el.dataset.n);
+   const active=n&&(n.path.includes(z.id)||z.path.includes(n.id));
+   el.classList.toggle('dim',!!n&&!active);el.classList.toggle('lit',!!active);
+   if(el.tagName.toLowerCase()==='g')el.setAttribute('aria-pressed',String(z.id===pinned));
+  }
+  trace.textContent=n?(n.path.slice(1).map(k=>byId.get(k).name).join('  →  ')||'Всего')+(n.ref?'  ·  строка УК '+n.ref:'')+'  •  '+fmt(n.rate)+' ₽/м²  ·  '+(monthly?rub(n.value):rub(M.round(n.rate*size)))+' в месяц  ·  '+pct(n)+(plan&&n.level===3&&n.delta===null?'  /  '+serviceChange:plan&&n.level===3?'  /  '+refName()+' '+fmt(n.previous)+' → '+fmt(n.value)+'  ('+deltaText(n.delta)+')':''):
+   (reference?'Справочно показана смета ОСС без охраны и сборов. Квитанция не раскрывает стоимость отдельных работ.':headline)||'Выберите поток мышью или стрелками. Нажмите Enter для фиксации, Esc для сброса.';
+ }
+ highlight(pinned);
+ const idOf=e=>e.target.closest('[data-n]')?.dataset.n||'';
+ const nodes=[...mount.querySelectorAll('.treeNode')];
+ let hovered='';
+ function press(id){
+  pinned=id===pinned?'':id;pinKey=pinned?semantic(byId.get(pinned)):'';
+  highlight(pinned);
+ }
+ mount.onpointermove=e=>{const id=idOf(e);if(e.pointerType==='mouse'&&!pinned&&hovered!==id){hovered=id;highlight(id)}};
+ mount.onpointerleave=()=>{hovered='';highlight(pinned)};
+ mount.onfocusin=e=>{
+  const id=idOf(e);if(!id)return;
+  for(const node of nodes)node.setAttribute('tabindex',node.dataset.n===id?'0':'-1');
+  if(!pinned)highlight(id);
+ };
+ mount.onfocusout=e=>{if(idOf(e))highlight(pinned)};
+ mount.onclick=e=>{if(e.target.closest('svg'))press(idOf(e))};
+ mount.onkeydown=e=>{
+  const id=idOf(e);
+  if(e.key==='Escape'&&pinned){e.preventDefault();press('');return}
+  if(!id)return;
+  if(['Enter',' '].includes(e.key)){e.preventDefault();press(id);return}
+  const n=byId.get(id),col=cols[n.level],i=col.indexOf(n);
+  const next={ArrowDown:col[i+1],ArrowUp:col[i-1],Home:col[0],End:col[col.length-1],ArrowLeft:byId.get(n.path.at(-2)),ArrowRight:n.children[0]}[e.key];
+  if(next){
+   e.preventDefault();
+   if(pinned)press('');
+   mount.querySelector('.treeNode[data-n="'+next.id+'"]').focus();
+  }
+ };
+ $('key').innerHTML=root.children.map(n=>'<span class="tag"><i style="background:'+palette[n.code]+'"></i>'+captions[n.code]+' <b>'+fmt(n.value)+'</b></span>').join('');
+ text('basis',workView?breakdownNote:r.actual?'Содержание в квитанции указано одной строкой. Охрану и строительный сбор сравниваем отдельно. Суммы округлены по каждой строке до копеек.':(original?'Разбивка как в опубликованной смете ОСС.':opaque?'Для общей ставки нет подтверждённой разбивки. Показан итог без распределения по работам.':'Работы сгруппированы по калькулятору УК. Состав разделов отличается от сметы ОСС.')+(plan?(r.which?' Изменение рассчитано относительно расчёта УК (колонка R).':' Для сравнения со сметой ОСС используем колонку S расчёта УК. Она иначе распределяет те же 160 ₽/м² по работам.')+' Минус означает снижение, плюс — рост.':'')+' Толщина потока соответствует сумме. Доли рассчитаны от всего платежа. Копейки распределены внутри разделов.');
+}
+function diagram(r){
+ const main=view==='tree';
+ select('views','view',view);select('sources','source',source);
+ $('sources').querySelectorAll('button').forEach(b=>b.hidden=b.dataset.source==='bill'?!r.actual:r.actual&&b.dataset.source!=='plan');
+ text('basisHint',r.actual?'Сколько можно сэкономить за месяц':'Сравнение сметы ОСС, расчёта УК и предложения');
+ $('sources').querySelector('[data-source="bill"]').textContent='Квитанция · '+invoiceLabel().toLowerCase();
+ text('planPick',planLabel());
+ if(main)$('flow').replaceChildren();else $('tree').replaceChildren();
+ $('bases').options[0].text='Смета ОСС → '+planLabel();
+ $('bases').options[1].text='Расчёт УК → '+planLabel();
+ $('bases').value=state.compare;
+ show('againstLabel',!r.actual&&main&&source==='plan');$('against').value=r.which===1?'uk':'oss';
+ for(const id of ['tree','sources','fit'])show(id,main);
+ for(const id of ['flow','expand','comparisonChoice'])show(id,!main);
+ if(r.actual){show('comparisonChoice',false);show('expand',false)}
+ show('granularity',main&&r.actual);
+ show('seeWork',!main&&r.actual);
+ select('granularity','depth',state.workDetail?'work':'brief');
+ text('workButton',source==='bill'?'Работы по ОСС':'По работам');
+ text('seeWork',state.mode==='custom'?'Работы в вашем расчёте':'Работы в предложении');
+ show('mobileScheme',main);
+ if(main)compositionView(r);else draw(r);
+}
+
+function draw(r){
+ const monthly=state.unit==='month',factor=monthly?state[state.obj]:1,ref=refName();
+ const a=r.base,b=r.end,unit=monthly?'₽/мес.':'₽/м²',before=monthly?a.month:a.rate,after=monthly?b.month:b.rate;
+ // Разности между округлёнными итогами распределяем по накопленным суммам.
+ function parts(p){return M.amounts({parts:p},factor)}
+ const split=!r.actual&&(r.dest===1||(r.hasSplit&&r.adjustment>=0));
+ const detailed=split&&(expand==='yes'||expand==='auto'&&r.idx===0);
+ $('expand').disabled=!split;
+ text('expand',detailed?'Свернуть работы':'Раскрыть работы');
+ $('expand').title=split?'Разбивка по смете УК':'При вводе общей цены без разбивки доступны только итоги';
+ const labels=titles.slice();
+ if(r.actual){labels[0]='Содержание и ремонт';labels[3]='Строительный мусор'}
+ function breakdown(v,scenario){
+  if(!detailed)return v;
+  const sets=[[0],[1,2,3,4,7],[5,6],[8],[9,10],[11]];
+  const vals=sets.map(ids=>M.sum(ids.map(i=>r.byGroup[i][scenario?(r.dest===1?'u':'amount'):r.which?'u':'o'])));
+  if(r.dest===2&&r.adjustment>0)vals.push(scenario?r.adjustment:0);
+  // Сводим накопленные значения к общей ставке с точностью до копейки.
+  let t=0;
+  const grouped=vals.map((z,i)=>{const prev=M.round(t);t+=z;return M.round((i===vals.length-1?v[0]:M.round(t))-prev)});
+  return [0,...v.slice(1),...grouped];
+ }
+ const old=r.actual?M.amounts(a,factor):parts(breakdown(a.parts,false)),now=r.actual?M.amounts(b,factor):parts(breakdown(b.parts,true));
+ labels.push('Управление','Инженерия и лифты','Доступ и связь','Текущий ремонт','Уборка и мойка','Территория','Иные изменения');
+ const items=old.map((v,i)=>({i,x:v,y:now[i],diff:M.round(now[i]-v),height:Math.max(v,now[i])})).filter(v=>v.height>0).sort((a,b)=>(a.i>=5?a.i-5:a.i+7)-(b.i>=5?b.i-5:b.i+7));
+ const difference=M.round(after-before);
+ text('charttitle',difference===0?'Сумма не меняется':(difference<0?'Снижение на ':'Рост на ')+fmt(Math.abs(difference))+' '+unit);
+ text('scope',names[r.idx]+' · '+fmt(state[state.obj])+' м² · '+(r.actual?diffCaption():state.extra==='none'?'Содержание и текущий ремонт':r.dest===1||state.extra==='old'?'С доплатами по ОСС':'С пересмотром доплат'));
+ const max=Math.max(0,...items.map(v=>v.height));
+ const change=(x,y)=>{
+  const diff=M.round(y-x);
+  return '<div class="movement '+(diff<0?'savingAmt':diff>0?'riseAmt':'sameAmt')+'"><strong>'+(diff===0?'Без изменений':signed(diff))+'</strong>'+(diff&&x?'<small>'+signed(100*diff/x)+'%</small>':'')+'</div>';
+ };
+ function bar(n,which){
+  return '<div class="amount '+which+'"><b>'+fmt(n)+'</b><div class="rail"><i style="width:'+(max?100*n/max:0)+'%"></i></div></div>';
+ }
+ const head='<div class="comparisonRow colhead"><span>Статья · '+unit+'</span><span>'+ref+'</span><span>'+destLabel()+'</span><span>Разница</span></div>';
+ const totals='<div class="comparisonRow comparisonSum"><strong>Всего</strong><strong>'+fmt(before)+'</strong><strong>'+fmt(after)+'</strong>'+change(before,after)+'</div>';
+ const rows=items.map(({i,x,y})=>'<div class="comparisonRow part" data-before="'+x+'" data-after="'+y+'"><span>'+labels[i]+'</span>'+bar(x,'startAmt')+bar(y,'endAmt')+change(x,y)+'</div>').join('');
+ $('flow').innerHTML=items.length?'<div class="pairChart" aria-label="'+diffCaption()+'">'+head+totals+rows+'</div>':'<p class="hint">Для сравнения в рублях в месяц укажите площадь больше нуля.</p>';
+ $('key').innerHTML='';
+ text('basis',items.length?'Полосы показывают суммы по статьям в одном масштабе. Знак «−» означает снижение, «+» — рост.'+(detailed?' Работы сгруппированы по расчёту УК.':'')+(r.actual?' В квитанции нет разбивки содержания по работам. Суммы округлены по строкам.':monthly||detailed?' Округление распределено между статьями.':''):'');
+}
+function billDetail(r){
+ const base=r.base,end=r.end;
+ text('expl','Содержание и ремонт в квитанции указаны общей суммой. В предложении общая ставка '+rub(r.rates[0])+'/м²'+
+  (r.idx?' и уборка паркинга '+rub(M.round(r.rates[r.idx]-r.rates[0]))+'/м²':'')+'. Охрана и вывоз строймусора учитываются отдельно.');
+ const row=(name,a,b,total=false)=>{
+  const d=M.round(b-a);
+  return '<tr class="'+(total?'tot':'')+'"><td>'+name+'</td><td>'+fmt(a)+'</td><td>'+fmt(b)+'</td><td class="'+cls(d)+'">'+signed(d)+'</td></tr>';
+ };
+ $('table').innerHTML='<div class="tablewrap"><table><thead><tr><th>Статья, ₽/м²</th><th>'+invoiceLabel()+'</th><th>'+planLabel()+'</th><th>Изменение</th></tr></thead><tbody>'+
+  ['Содержание и ремонт','','Охрана','Вывоз строительного мусора'].map((n,i)=>n&&(base.parts[i]||end.parts[i])?row(n,base.parts[i],end.parts[i]):'').join('')+
+  row('Итого за м²',base.rate,end.rate,true)+'</tbody></table></div>';
+}
+function mobileCaptions(table,labels){
+ for(const body of [table.tBodies[0],table.tFoot]){
+  if(!body)continue;
+  for(const row of body.rows){
+   let i=0;
+   for(const cell of row.cells){
+    if(i)cell.dataset.caption=labels[i];
+    i+=cell.colSpan;
+   }
+  }
+ }
+}
+function detail(r){
+ renderDetail(r);
+ $('table').insertAdjacentHTML('afterbegin','<p class="mobileHeading">'+diffCaption()+' · ₽/м²</p>');
+ mobileCaptions($('table').querySelector('table'),r.actual?['',invoiceLabel(),planLabel(),'Изменение']:['','ОСС','УК',planLabel(),'Изменение']);
+}
+function renderDetail(r){
+ show('maps',!r.actual);$('details').querySelector('.bar .hint').hidden=r.actual;
+ if(r.actual)return billDetail(r);
+ const x=state,k=r.which;
+ let h='<div class="tablewrap"><table><thead><tr><th>Статья, ₽/м² в месяц</th><th>ОСС</th><th>УК</th><th>'+planLabel()+'</th><th>Разница<br><small>'+diffCaption()+'</small></th></tr></thead><tbody>';
+ const money=v=>v==null?'—':fmt(v);
+ function line(label,values,kind='',id='',desc=''){
+  const change=values[r.dest]==null||values[k]==null?null:M.round(values[r.dest]-values[k]);
+  const name=id?'<button data-group="'+id+'" aria-expanded="'+opened.has(id)+'">'+label+'</button>':label;
+  h+='<tr class="'+kind+'"><td>'+name+(desc?'<div class="hint">'+desc+'</div>':'')+'</td>'+values.map(v=>'<td>'+money(v)+'</td>').join('')+'<td class="'+(change==null?'':cls(change))+'">'+(change===null?'—':signed(change))+'</td></tr>';
+ }
+ const vs=i=>[r.a.parts[i],r.b.parts[i],r.c.parts[i]];
+ if(map==='cost'){
+  text('expl','В колонке ОСС использовано распределение из колонки S файла УК. В ней на ремонт отнесено 26,31 ₽/м², в исходной диаграмме — 18,94. Итого по общим работам в обеих разбивках 160 ₽/м². '+(r.hasSplit?'Общая ставка округляется отдельно. У ремонта единый лимит, если выбран расчёт по статьям.':'Введена общая ставка без разбивки. Прочерк означает, что доля неизвестна.'));
+  r.byGroup.forEach((g,i)=>{
+   let id='g'+i;line(g.name,[g.o,g.u,g.amount],'',id);
+   if(opened.has(id))g.rows.forEach(v=>line(v.i+' · '+M.labels[v.i],[v.o,v.u,v.amount],'sub'));
+  });
+  if(r.adjustment)line('Иные изменения по дому',[0,0,r.adjustment]);
+  const rounding=M.round(r.c.parts[0]-M.sum(r.byGroup.map(g=>M.round(g.amount||0)))-M.round(r.adjustment));
+  if(rounding&&r.hasSplit)line('Округление общей ставки',[0,0,rounding]);
+ }else{
+  text('expl','Группы и строки взяты из исходной диаграммы. Уборка паркинга вынесена из содержания помещений, чтобы показать её отдельно. В декабрьском файле УК работы сгруппированы иначе. Сравнение по его строкам доступно на соседней вкладке. Прочерк означает, что точного соответствия нет.');
+  M.sections.filter(a=>a[2]==='c').forEach(([id,n,,a])=>{
+   line(n,[a,null,null],'',id);
+   if(opened.has(id))M.lines.filter(row=>row[0]===id&&row[2]>0).forEach(([,s,v])=>line(s.replace(' (не работает)',''),[v,null,null],'sub'));
+  });
+ }
+ line('Общие работы',vs(0),'tot');
+ if(r.idx)line(titles[1],vs(1),'','','УК · 57. В смете ОСС — п. 1.1.10');
+ if(x.extra!=='none'){
+  line(titles[2],vs(2));
+  if(r.idx===0)line(titles[3],vs(3));
+  line('«Умный дом»',vs(4),'','smart');
+  if(opened.has('smart'))M.lines.filter(z=>z[0]==='su').forEach(([,n,v])=>line(n.replace(' (не работает)',''),[v,v,x.extra==='new'?0:v],'sub'));
+ }
+ line('Итого за м²',[r.a.rate,r.b.rate,r.c.rate],'tot');
+ $('table').innerHTML=h+'</tbody></table></div><p class="hint">Изменения рассчитаны относительно '+(k?'предложения УК.':'сметы ОСС.')+' Нулевой расход в смете не доказывает прекращения работы.</p>';
+}
+function payments(r){
+ renderPayments(r);
+ text('paymentsCaption',r.actual?'По квитанции → '+planLabel():diffCaption());
+ mobileCaptions($('payments'),['','м²',r.actual?'Период':'Смета ОСС',r.actual?'По квитанции':'Расчёт УК',planLabel(),'Изменение']);
+}
+function renderPayments(r){
+ const heads=$('payments').tHead.rows[0].cells;
+ heads[2].textContent=r.actual?'Период':'Смета ОСС';heads[3].textContent=r.actual?'По квитанции':'Расчёт УК';
+ show('paytotal',!r.actual);show('annual',!r.actual);
+ if(r.actual){
+  text('payplan',planLabel());text('payref','Изменение');
+  r.all.forEach((cols,i)=>{
+   const cells=$('payrows').rows[i].cells,d=M.round(cols[2].month-cols[3].month);
+   cells[2].textContent=M.invoices[i].period;cells[3].textContent=rub(cols[3].month);cells[4].textContent=rub(cols[2].month);
+   cells[5].textContent=signed(d)+' ₽';cells[5].className=cls(d);
+  });
+  text('addnote','Указаны ставки из квитанций разных месяцев. Платежи по объектам не суммируются. '+(state.keepFee?'Сбор за строймусор сохранён для квартиры и кладовой.':'В предложении сбор за строймусор исключён для квартиры и кладовой.'));
+  return;
+ }
+ const totals=[0,0,0];
+ text('payplan',planLabel());text('payref','Разница · '+diffCaption());
+ r.all.forEach((tr,i)=>{
+  const cells=$('payrows').rows[i].cells;
+  tr.forEach((val,j)=>{cells[j+2].textContent=rub(val.month);totals[j]+=val.month});
+  const diff=M.round(tr[r.dest].month-tr[r.which].month);
+  cells[5].textContent=signed(diff)+' ₽';cells[5].className=cls(diff);
+ });
+ const diff=M.round(totals[r.dest]-totals[r.which]);
+ $('paytotal').innerHTML='<tr><td colspan="2">Всего по трём объектам</td>'+totals.map(v=>'<td>'+rub(v)+'</td>').join('')+'<td class="'+cls(diff)+'">'+signed(diff)+' ₽</td></tr>';
+ text('annual',destLabel()+' · Содержание и текущий ремонт всего дома за год — '+rub(r.annual[r.dest])+'. '+(r.annualSaving>=0?'Снижение':'Рост')+' относительно '+(r.which?'расчёта УК':'сметы ОСС')+' — '+rub(Math.abs(r.annualSaving))+'.');
+ text('addnote','По дому учтены только ставки СиР после округления. Для одного объекта укажите нулевую площадь остальных. '+(state.extra==='none'?'Охрана, «умный дом» и строительный сбор исключены.':'К ОСС и УК добавлены прежние доплаты 72,37 / 237,07 ₽ за м². '+(state.extra==='new'?'В предложении остаётся только охрана 40,85 / 218,62 ₽ за м².':'В предложении сохранены те же доплаты.'))+' Учтены только перечисленные статьи ЕПД.');
+}
+let lastLayout='';
+function render(){
+ const bad=M.objects.filter(id=>!Number.isFinite(state[id]));
+ for(const id of ['size',...M.objects]){
+  const invalid=bad.includes(id==='size'?state.obj:id);
+  $(id).setAttribute('aria-invalid',String(invalid));
+  text(id+'Error',invalid?'Укажите от 0 до 100 000 м²':'');
+ }
+ $('results').classList.toggle('pending',bad.length>0);
+ for(const id of ['summary','message','details','annual','paytotal'])$(id).inert=!!bad.length;
+ chart.inert=!!bad.length;
+ $('print').disabled=bad.length>0;
+ if(bad.length){
+  $('copy').disabled=true;
+  text('error','Проверьте площадь ('+bad.map(i=>names[M.objects.indexOf(i)]).join(', ')+'). До исправления показан предыдущий расчёт.');
+  show('error',true);
+  select('types','obj',state.obj);
+  return;
+ }
+ const actual=isActual();
+ select('billing','basis',actual?'actual':'estimates');
+ document.querySelector('.includeBox').hidden=actual;show('billControls',actual);
+ $('results').classList.toggle('receipts',actual);
+
+ show('reviseRow',state.extra!=='none');
+ $('revise').disabled=state.extra==='none';
+ $('origin').href=originLink+'#'+state.obj;
+ select('types','obj',state.obj);select('maps','map',map);select('units','unit',state.unit);
+ let result;
+ try{
+  for(const id of M.objects.concat(fields)){
+   const v=$(id);
+   if(v.type==='number'&&!v.parentElement.closest('div[id][hidden]:not(#editor)')&&(v.value===''||!v.checkValidity()))throw Error('Заполните все активные поля допустимыми числами.');
+  }
+  result=M.calculate(state);
+ }catch(e){
+  $('results').classList.add('invalid');show('error',true);text('error',e.message+' Проверьте площадь.');$('copy').disabled=true;
+  return;
+ }
+ $('copy').disabled=false;show('error',false);$('results').classList.remove('invalid');
+ const layout=[state.obj,state.compare,source,view,state.unit,state.workDetail,expand].join('|');
+ $('summary').classList.toggle('wide',Math.max(...result.all[result.idx].map(z=>z.month))>=100000);
+ summary(result);diagram(result);detail(result);payments(result);updateHash();
+ if(lastLayout&&lastLayout!==layout){
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+   const el=$(view==='tree'?'tree':'flow');
+   el.getAnimations?.().forEach(a=>a.cancel());
+   el.animate?.([{opacity:.84,transform:'translateY(3px)'},{opacity:1,transform:'translateY(0)'}],{duration:160,easing:'ease-out'});
+  }
+ }
+ lastLayout=layout;
+}
+const overview=$('overview'),chart=document.querySelector('.graphic');
+$('fit').onclick=()=>{
+ if(overview.open)return overview.close();
+ overview.y=scrollY;
+ overview.append(chart);text('fit','Закрыть ×');overview.showModal();$('fit').focus();
+};
+overview.onclose=()=>{
+ overview.after(chart);text('fit','Схема целиком');
+ if(compactMedia.matches){$('mobileScheme').focus({preventScroll:true});chart.scrollIntoView({block:'start'})}
+ else{$('fit').focus({preventScroll:true});scrollTo(0,overview.y)}
+};
+compactMedia.addEventListener('change',()=>{if(overview.open)overview.close()});
+$('print').title='Распечатать текущее сравнение';
+$('billing').onclick=e=>{
+ const b=e.target.dataset.basis;if(!b||isActual()===(b==='actual'))return;
+ const active=b==='actual';
+ state.compare=active?'actual':'oss';
+ source=active?'bill':'oss';view=active?'change':'tree';state.unit=active?'month':'rate';
+ expand='auto';sync();render();
+};
+$('keepFee').onchange=()=>{state.keepFee=$('keepFee').checked;render()};
+$('granularity').onclick=e=>{
+ const depth=e.target.dataset.depth;if(!depth)return;
+ state.workDetail=depth==='work';render();
+};
+$('seeWork').onclick=()=>{
+ state.workDetail=true;source='plan';view='tree';render();
+ $('workButton').focus({preventScroll:true});
+};
+$('views').onclick=e=>{if(e.target.dataset.view){view=e.target.dataset.view;if(view==='tree'&&state.compare==='revision')source='uk';render()}};
+$('sources').onclick=e=>{if(e.target.dataset.source){source=e.target.dataset.source;if(source==='plan'&&state.compare==='revision')state.compare='oss';render()}};
+$('expand').onclick=()=>{expand=expand==='yes'||(expand==='auto'&&state.obj==='flat')?'no':'yes';render()};
+$('bases').onchange=e=>{state.compare=e.target.value;render()};
+$('against').onchange=e=>{state.compare=e.target.value;render()};
+for(const id of ['include','revise'])$(id).onchange=()=>{
+ state.extra=!$('include').checked?'none':$('revise').checked?'new':'old';
+ $('extra').value=state.extra;render();
+};
+for(const [seg,key,attr] of [['types','obj','obj'],['units','unit','unit'],['maps','map','map']]){
+ $(seg).onclick=e=>{
+  const v=e.target.dataset[attr];if(!v||v===(key==='map'?map:state[key]))return;
+  if(key==='obj')expand='auto';
+  if(key==='map')map=v;else state[key]=v;
+  if(key==='obj')$('size').value=$(v).value;
+  render();
+ };
+}
+$('table').onclick=e=>{
+ const b=e.target.closest('button[data-group]');if(!b)return;
+ const key=b.dataset.group;opened.has(key)?opened.delete(key):opened.add(key);
+ detail(M.calculate(state));$('table').querySelector('[data-group="'+key+'"]').focus({preventScroll:true});
+};
+for(const id of ['size',...M.objects,...fields]){
+ $(id).addEventListener('input',()=>{
+  const key=id==='size'?state.obj:id,v=$(id);
+  state[key]=M.objects.includes(key)?parseArea(v.value):typeof state[key]==='number'?v.valueAsNumber:v.value;
+  if(id==='size')$(key).value=v.value;
+  if(id===state.obj)$('size').value=v.value;
+  render();
+ });
+}
+for(const el of document.querySelectorAll('.areaInput')){
+ el.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();el.blur()}});
+}
+$('print').onclick=()=>window.print();
+$('copy').onclick=async()=>{
+ const q=updateHash(),local=location.protocol==='file:',s=location.href.split('#')[0]+'#'+q;
+ if(local){
+  const copy=document.documentElement.cloneNode(true);
+  copy.dataset.saved=q.toString();
+  copy.querySelectorAll('nav a, .archiveLink').forEach(e=>e.hidden=true);
+  const blob=new Blob(['<!doctype html>\n'+copy.outerHTML],{type:'text/html;charset=utf-8'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Шагала 13 — '+names[M.objects.indexOf(state.obj)]+' — сравнение.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),3000);notify('Запрошено сохранение расчёта');return;
+ }
+ try{await navigator.clipboard.writeText(s);notify('Ссылка скопирована')}
+ catch{window.prompt('Скопируйте ссылку на расчёт',s)}
+};
+if(location.protocol==='file:'){
+ const copy=$('copy'),label='Сохранить расчёт';
+ copy.querySelector('span').textContent=label;copy.title=label;copy.setAttribute('aria-label',label);
+ copy.querySelector('path').setAttribute('d','M12 3V16M6 10L12 16L18 10M4 16V20H20V16');
+}
+function openParameters(){
+ if(overview.open)overview.close();
+ wideTree=false;pinKey='';branches.clear();
+ state={...M.defaults,...M.setup()};source='oss';view='tree';map='cost';expand='auto';fromKP=false;opened.clear();
+ restore();sync();render();
+}
+window.addEventListener('hashchange',openParameters);
+openParameters();
+</script></body></html>
